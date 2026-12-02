@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T14:11:07.556Z",
-  "collectionDate": "2026.11.30",
-  "displayDate": "2026.12.01",
+  "updatedAt": "2026-12-02T20:00:11.239Z",
+  "collectionDate": "2026.12.02",
+  "displayDate": "2026.12.03",
   "totalCount": 10,
   "sources": [
     "ZDNet Korea",
@@ -11,102 +11,102 @@
     {
       "id": 1,
       "number": "01",
-      "title": "\"AI공격, 이렇게 대응 하세요\"...위드네트웍스, 전자책 배포",
+      "title": "노트북 한 대로 30억 행 데이터 분석…AWS가 주목한 '덕DB'의 힘",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.11.30",
-      "link": "https://zdnet.co.kr/view/?no=20261201230152",
-      "summary": "AI 기반 통합 ICT·사이버보안 전문 기업 위드네트웍스(대표 안종업)가 AI 공격 시대의 자산·취약점 관리 전략을 담은 전자책 'AI는 우리가 모르는 자산, 방치된 취약점부터 찾는다'를 공개하고 자사 홈페이지에서 무료로 배포했다."
+      "date": "2026.12.02",
+      "link": "https://zdnet.co.kr/view/?no=20261203042822",
+      "summary": "[라스베이거스(미국)=한정호 기자] 아마존웹서비스(AWS)가 인수한 덕랩스의 오픈소스 데이터 분석 엔진 '덕DB'가 노트북 한 대로 30억 행 규모 데이터를 분석하는 기술력을 선보였다. 컴퓨팅 자원 활용 효율을 높인 덕DB는 인공지능(AI) 에이전트 시대 데이터 분석 기술로 주목받고 있다."
     },
     {
       "id": 2,
       "number": "02",
-      "title": "티쓰리큐 EDPP, ‘2026 대한민국 SW기술대상’ 대상 수상",
+      "title": "AI 도입 서두르지 않았더니 더 빨라졌다…델타항공·콕스의 역발상",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.11.30",
-      "link": "https://zdnet.co.kr/view/?no=20261201224844",
-      "summary": "AI·빅데이터 플랫폼 전문기업 티쓰리큐(대표 박병훈)는 자사의 데이터 기반 DX/AX 전주기 공통 플랫폼 'EDPP(Enterprise Data Processing Platform)'가 ‘2026 대한민국 SW기술대상’에서 최고상인 대상(부총리 겸 과학기술정보통신부 장관상)을 수상했다고 1일 밝혔다."
+      "date": "2026.12.02",
+      "link": "https://zdnet.co.kr/view/?no=20261203041548",
+      "summary": "[라스베이거스(미국)=한정호 기자] 글로벌 항공·자동차 기업들이 인공지능(AI) 에이전트 도입 과정에서 속도보다 신뢰성 확보를 우선하며 성과를 내고 있다. AI 에이전트 개발에 앞서 데이터 관리와 보안, 접근 권한 등 공통 기반을 구축해 오히려 서비스 출시 속도를 높이고 임직원 업무 생산성까지 끌어올린 모습이다."
     },
     {
       "id": 3,
       "number": "03",
-      "title": "오픈놀 \"청창사 입교생이 펀드 굴리는 투자자로\"",
+      "title": "AWS \"AI 에이전트, 데이터 넘어 기업 업무 맥락까지 이해해야\"",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.11.30",
-      "link": "https://zdnet.co.kr/view/?no=20261201224102",
-      "summary": "2012년 봄, 연세대학교 벤처센터에서 직원 5명의 회사가 문을 열었다. 같은 해 청년창업사관학교에 입교해 정부의 창업 지원을 받으며 사업을 다듬었다. 엔젤투자와 전략적 투자로 버티던 이 회사는 2016년 첫 기관 투자를 유치했고, 2021년 말 상장 전 투자 단계에서 200여억원 규모의 자금을 모았다."
+      "date": "2026.12.02",
+      "link": "https://zdnet.co.kr/view/?no=20261203035628",
+      "summary": "[라스베이거스(미국)=한정호 기자] 아마존웹서비스(AWS)가 인공지능(AI) 에이전트에 기업 데이터를 제공하는 것을 넘어 해당 데이터가 지닌 의미와 업무 맥락까지 이해하도록 지원한다. 기업 내부에 흩어진 지식과 업무 노하우를 AI 에이전트가 공동으로 활용할 수 있도록 하고 이를 기반으로 여러 에이전트가 협업하는 환경을 구축한다는 목표다."
     },
     {
       "id": 4,
       "number": "04",
-      "title": "中은 국가가 뛰는데…韓 핵심광물 기업은 각자도생",
+      "title": "AI 에이전트에 발맞춘 AWS…데이터베이스부터 권한 관리까지 손본다",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.11.30",
-      "link": "https://zdnet.co.kr/view/?no=20261201222413",
-      "summary": "글로벌 핵심광물 확보 경쟁이 기업 간 경쟁을 넘어 국가 대항전으로 확대되고 있지만 국내 기업들은 여전히 막대한 투자 위험을 자체적으로 감내하고 있다. 중국이 정부 지원을 등에 업고 수익성이 낮은 사업에도 투자를 지속하는 가운데 국내 기업들은 기술을 확보하고도 경제성에 발목이 잡혀 사업화를 추진하지 못하는 실정이다."
+      "date": "2026.12.02",
+      "link": "https://zdnet.co.kr/view/?no=20261203030349",
+      "summary": "[라스베이거스(미국)=한정호 기자] 아마존웹서비스(AWS)가 인공지능(AI) 에이전트의 업무 처리 속도에 맞춰 데이터 인프라를 재설계한다. 여러 AI 에이전트가 동시에 데이터를 활용해 애플리케이션을 개발하고 분석할 수 있도록 데이터베이스(DB) 기능을 개선하는 한편 데이터 탐색과 접근 권한 관리 기술도 손본다."
     },
     {
       "id": 5,
       "number": "05",
-      "title": "AI로 일은 빨라졌는데…기업 절반 가까이 \"생산성 그대로\"",
+      "title": "AWS \"AI 에이전트 시대 숨은 영웅은 데이터 인프라\"",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.11.30",
-      "link": "https://zdnet.co.kr/view/?no=20261201220115",
-      "summary": "기업의 인공지능(AI) 도입이 늘고 있지만, AI를 활용하는 기업의 절반 가까이는 생산성 개선 효과가 거의 없다고 평가했다. 한국경영자총협회는 1일 이 같은 내용의 '2027년 기업 경영전망 조사' 결과를 발표했다. 서던포스트와 함께 지난 11월 9~23일 근로자 30인 이상 기업 203개사의 최고경영자(CEO)와 임원을 조사했다."
+      "date": "2026.12.02",
+      "link": "https://zdnet.co.kr/view/?no=20261203022022",
+      "summary": "[라스베이거스(미국)=한정호 기자] \"인공지능(AI) 시대의 숨은 영웅은 데이터 인프라입니다. 실제 운영 환경에서 성과를 내는 AI 에이전트 뒤에는 데이터 인프라가 있습니다."
     },
     {
       "id": 6,
       "number": "06",
-      "title": "데이터센터 건설 제동 앞에서 AI 컴퓨팅 비용을 다시 계산해야 하는 이유",
+      "title": "다음 단계 학습의 관문으로 안전·보안 기준을 내건 앤트로픽",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.11.30",
-      "link": "https://www.itworld.co.kr/article/4254928/it-%EB%A6%AC%EB%8D%94%EB%93%A4%EC%9D%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%84%BC%ED%84%B0%EC%97%90-%EB%8C%80%ED%95%9C-%EB%B0%98%EB%B0%9C%EC%97%90-%EB%8C%80%EB%B9%84%ED%95%9C-%EA%B3%84%ED%9A%8D%EC%9D%84.html",
-      "summary": "분석가들은 데이터 센터 개발 속도가 둔화되면 클라우드 용량, AI 모델 가격, 그리고 기업 도입에 영향을 미칠 것이라고 전망한다."
+      "date": "2026.12.02",
+      "link": "https://www.itworld.co.kr/article/4255467/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%94%84%EB%A1%A0%ED%8B%B0%EC%96%B4-%EB%AA%A8%EB%8D%B8-%EC%B6%9C%EC%8B%9C-%EC%A4%91%EB%8B%A8%ED%95%98%EA%B3%A0-ai-%EA%B7%9C%EC%A0%9C-%EB%A7%88%EB%A0%A8-%EC%B6%94.html",
+      "summary": "앤트로픽이 기술 인력 100명 이상을 보안 프로젝트로 전환 배치하고 있으며, 내부 보안 문제 1만 8,000건을 수정했다."
     },
     {
       "id": 7,
       "number": "07",
-      "title": "마이크로소프트 365 대규모 장애 이후 1시간 복구 목표와 CIO의 점검 과제",
+      "title": "데이터센터 건설 제동 앞에서 AI 컴퓨팅 비용을 다시 계산해야 하는 이유",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.11.30",
-      "link": "https://www.itworld.co.kr/article/4254918/%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8-365-%EB%8C%80%EA%B7%9C%EB%AA%A8-%EC%9E%A5%EC%95%A0-%EC%9D%B4%ED%9B%84-1%EC%8B%9C%EA%B0%84-%EB%B3%B5%EA%B5%AC-%EB%AA%A9%ED%91%9C%EC%99%80.html",
-      "summary": "인증 서비스와 관리 콘솔까지 함께 멈출 수 있다는 점이 이번 장애로 드러나면서, CIO는 클라우드 의존도와 대체 소통 수단을 다시 점검해야 하는 상황이 됐다. 2108335628 Credit: IB Photography - shutterstock."
+      "date": "2026.12.02",
+      "link": "https://www.itworld.co.kr/article/4254928/it-%EB%A6%AC%EB%8D%94%EB%93%A4%EC%9D%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%84%BC%ED%84%B0%EC%97%90-%EB%8C%80%ED%95%9C-%EB%B0%98%EB%B0%9C%EC%97%90-%EB%8C%80%EB%B9%84%ED%95%9C-%EA%B3%84%ED%9A%8D%EC%9D%84.html",
+      "summary": "분석가들은 데이터 센터 개발 속도가 둔화되면 클라우드 용량, AI 모델 가격, 그리고 기업 도입에 영향을 미칠 것이라고 전망한다."
     },
     {
       "id": 8,
       "number": "08",
-      "title": "오픈AI GPT-6.2 과금 오류 정정…기업이 점검해야 할 AI 구독 예산",
+      "title": "마이크로소프트 365 대규모 장애 이후 1시간 복구 목표와 CIO의 점검 과제",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.11.30",
-      "link": "https://www.itworld.co.kr/article/4254898/%EC%98%A4%ED%94%88ai-gpt-6-2-%EA%B3%BC%EA%B8%88-%EC%98%A4%EB%A5%98-%EC%A0%95%EC%A0%95-%EA%B8%B0%EC%97%85%EC%9D%B4-%EC%A0%90%EA%B2%80%ED%95%B4%EC%95%BC-%ED%95%A0-ai-%EA%B5%AC%EB%8F%85-%EC%98%88.html",
-      "summary": "오픈AI가 출시 이후 모델 사용량을 할인된 수치로 계산하던 과금 실수를 바로잡으면서, 아스트라와 솔 사용자는 요금제 한도에 훨씬 빨리 도달하게 됐다. Credit: Vitor Miranda / Shutterstock 오픈AI가 자사 GPT-6."
+      "date": "2026.12.02",
+      "link": "https://www.itworld.co.kr/article/4254918/%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8-365-%EB%8C%80%EA%B7%9C%EB%AA%A8-%EC%9E%A5%EC%95%A0-%EC%9D%B4%ED%9B%84-1%EC%8B%9C%EA%B0%84-%EB%B3%B5%EA%B5%AC-%EB%AA%A9%ED%91%9C%EC%99%80.html",
+      "summary": "인증 서비스와 관리 콘솔까지 함께 멈출 수 있다는 점이 이번 장애로 드러나면서, CIO는 클라우드 의존도와 대체 소통 수단을 다시 점검해야 하는 상황이 됐다. 2108335628 Credit: IB Photography - shutterstock."
     },
     {
       "id": 9,
       "number": "09",
-      "title": "‘비싼 PC 대신’ 마이크로소프트의 승부수는 클라우드 PC",
+      "title": "오픈AI GPT-6.2 과금 오류 정정…기업이 점검해야 할 AI 구독 예산",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.11.30",
-      "link": "https://www.itworld.co.kr/article/4254262/%EB%B9%84%EC%8B%BC-pc-%EB%8C%80%EC%8B%A0-%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8%EC%9D%98-%EC%8A%B9%EB%B6%80%EC%88%98%EB%8A%94-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-pc.html",
-      "summary": "PC 가격이 오르는 가운데 마이크로소프트가 윈도우 365를 기존 PC의 수명을 늘리는 방안으로 제시하고 있다. Credit: katielwhite91 감당하기 어려운 가격 탓에 많은 기업이 PC 교체를 미루고 있는 가운데, 마이크로소프트가 새로운 대안으로 ‘클라우드 PC’로의 업그레이드를 내놨다."
+      "date": "2026.12.02",
+      "link": "https://www.itworld.co.kr/article/4254898/%EC%98%A4%ED%94%88ai-gpt-6-2-%EA%B3%BC%EA%B8%88-%EC%98%A4%EB%A5%98-%EC%A0%95%EC%A0%95-%EA%B8%B0%EC%97%85%EC%9D%B4-%EC%A0%90%EA%B2%80%ED%95%B4%EC%95%BC-%ED%95%A0-ai-%EA%B5%AC%EB%8F%85-%EC%98%88.html",
+      "summary": "오픈AI가 출시 이후 모델 사용량을 할인된 수치로 계산하던 과금 실수를 바로잡으면서, 아스트라와 솔 사용자는 요금제 한도에 훨씬 빨리 도달하게 됐다. Credit: Vitor Miranda / Shutterstock 오픈AI가 자사 GPT-6."
     },
     {
       "id": 10,
       "number": "10",
-      "title": "직원 깃허브 계정에서 시작된 원패스워드 침해 사고…내부 소스코드 포함돼",
+      "title": "‘비싼 PC 대신’ 마이크로소프트의 승부수는 클라우드 PC",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.11.30",
-      "link": "https://www.itworld.co.kr/article/4254255/1password-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9C%A0%EC%B6%9C-%EC%82%AC%EA%B3%A0%EC%97%90%EB%8A%94-%EC%9D%BC%EB%B6%80-%EA%B3%A0%EA%B0%9D-%EC%A0%95%EB%B3%B4%EC%99%80-%EB%82%B4%EB%B6%80-%EC%86%8C%EC%8A%A4.html",
-      "summary": "원패스워드가 직원 깃허브 계정을 통한 침해로 일부 사용자의 관리 데이터와 내부 소스코드가 유출됐다고 밝히면서도, 비밀번호 보관함과 이를 보호하는 키는 안전하다고 강조했다."
+      "date": "2026.12.02",
+      "link": "https://www.itworld.co.kr/article/4254262/%EB%B9%84%EC%8B%BC-pc-%EB%8C%80%EC%8B%A0-%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%86%8C%ED%94%84%ED%8A%B8%EC%9D%98-%EC%8A%B9%EB%B6%80%EC%88%98%EB%8A%94-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-pc.html",
+      "summary": "PC 가격이 오르는 가운데 마이크로소프트가 윈도우 365를 기존 PC의 수명을 늘리는 방안으로 제시하고 있다. Credit: katielwhite91 감당하기 어려운 가격 탓에 많은 기업이 PC 교체를 미루고 있는 가운데, 마이크로소프트가 새로운 대안으로 ‘클라우드 PC’로의 업그레이드를 내놨다."
     }
   ]
 }
