@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-06T05:45:02.573Z",
-  "collectionDate": "2026.12.05",
-  "displayDate": "2026.12.06",
+  "updatedAt": "2026-12-07T06:07:17.160Z",
+  "collectionDate": "2026.12.06",
+  "displayDate": "2026.12.07",
   "totalCount": 10,
   "sources": [
     "ZDNet Korea",
@@ -11,102 +11,102 @@
     {
       "id": 1,
       "number": "01",
-      "title": "지희정 그룹장 \"AI가 미디어아트 제작 생산성 10배↑\"",
+      "title": "크래프톤, 세계 3대 AI 학회 '뉴립스'서 논문 9편 채택",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.05",
-      "link": "https://zdnet.co.kr/view/?no=20261206142942",
-      "summary": "인공지능(AI) 도입으로 미디어아트 제작 생산성이 약 10배 이상 높아졌다는 지적이 나왔다. 지희정 디스트릭트(d'strict) 그룹장은 광주과학기술원(GIST) 한국문화기술연구소(소장 윤정원)가 서울 과학기술컨벤션센터에서 개최한 ‘제2회 AI&CT 융합 연구의 현재와 미래’ 포럼에서 두 번째 세션 주제발표자로 나서 이 같이 말했다."
+      "date": "2026.12.06",
+      "link": "https://zdnet.co.kr/view/?no=20261207145803",
+      "summary": "크래프톤이 대형 언어모델을 활용해 소형 언어모델을 효율적으로 개발하는 인공지능(AI) 기술로 세계적인 AI 학회에서 연구 성과를 인정받았다. 해당 기술을 자체 소형 언어모델 개발에 적용해 초기 학습 구간에서 필요한 연산량을 약 40% 줄였다."
     },
     {
       "id": 2,
       "number": "02",
-      "title": "한국연구재단 정책자문위원 15인 체제로…\"50주년 논의\"",
+      "title": "SOOP, 5명 이사로 승진…콘텐츠·플랫폼 사업 추진 속도↑",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.05",
-      "link": "https://zdnet.co.kr/view/?no=20261206134551",
-      "summary": "한국연구재단이 정책자문위원 4명을 추가로 새로 임명했다. 11명에서 15명으로 늘게 됐다. 한국연구재단은 지난 4일 서울 코리아나 호텔에서 '제5기 NRF 정책자문위원회 3차 회의'를 개최했다."
+      "date": "2026.12.06",
+      "link": "https://zdnet.co.kr/view/?no=20261207104233",
+      "summary": "SOOP은 사업본부장 3명과 기술 부문 책임자 2명을 포함해 5명을 정기 임원 인사에서 이사로 승진시켰다. 콘텐츠 사업과 플랫폼 기술 현장을 이끌어 온 차세대 리더를 중용해 내년도 주요 사업 추진에 속도를 내는 데 초점을 두고 인사를 진행했다."
     },
     {
       "id": 3,
       "number": "03",
-      "title": "[ZD e게임] 성장 재미 충실한 MMORPG…넥슨 '템빨: 오버기어드'",
+      "title": "트러스테이, 일신건영 휴먼빌에 주거플랫폼 ‘노크타운’ 도입 협약",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.05",
-      "link": "https://zdnet.co.kr/view/?no=20261206122946",
-      "summary": "캐릭터가 강해지는 과정은 MMORPG을 즐기는 핵심 재미 중 하나다. 넥슨은 신작 '템빨: 오버기어드'에 장비 중심 성장 시스템을 비롯해 다양한 수집 요소를 구현하며 장르 본연의 재미를 살리는 데 집중했다. 사냥과 장비 제작뿐 아니라 필드 탐험, 숨겨진 퀘스트 등 다양한 활동을 성장과 연결했다."
+      "date": "2026.12.06",
+      "link": "https://zdnet.co.kr/view/?no=20261207145713",
+      "summary": "트러스테이가 일신건영과 주거 브랜드 '휴먼빌' 단지에 주거플랫폼 '노크타운'을 도입하기 위한 업무협약(MOU)을 지난달 24일 체결했다. 7일 회사에 따르면, 이번 협약으로 트러스테이의 주거 플랫폼 노크타운과 커뮤니티 운영관리 솔루션 '노크존'이 일신건영 휴먼빌의 분양·입주 현장에 적용된다."
     },
     {
       "id": 4,
       "number": "04",
-      "title": "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
+      "title": "이퀄베리 앞세운 부스터스, 5000만불 수출의 탑 수상",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.05",
-      "link": "https://zdnet.co.kr/view/?no=20261206123836",
-      "summary": "ACC2026, 10일 서울신라호텔서 개최...델-구글-MS 등 참석 오는 10일 서울 중구 서울신라호텔에서 'AI & 클라우드 컨퍼런스 2026(ACC 2026)'가 개최됩니다. 이날 행사는 기업이 인공지능(AI)과 클라우드 투자를 실제 사업 성과로 연결할 수 있는 실행 전략을 다룹니다."
+      "date": "2026.12.06",
+      "link": "https://zdnet.co.kr/view/?no=20261207141547",
+      "summary": "브랜드 커머스 기업 부스터스가 스킨케어 브랜드 이퀄베리를 앞세워 수출 규모를 확대하고 있다. 미국 아마존에서 쌓은 브랜드 인지도를 바탕으로 미국과 영국의 주요 오프라인 유통채널에도 잇달아 진출하며 해외 사업 기반을 넓히고 있다."
     },
     {
       "id": 5,
       "number": "05",
-      "title": "우체국 알뜰폰, 연말 신규 가입자에 골드바 쏜다",
+      "title": "동아ST, 도우와 AI 솔루션 독점판매계약",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.05",
-      "link": "https://zdnet.co.kr/view/?no=20261204192125",
-      "summary": "우정사업본부가 우체국 알뜰폰 신규 가입자를 대상으로 골드바와 도서문화상품권을 내건 연말 경품 행사를 진행한다. 우본은 통신비는 가볍게, 연말혜택은 풍성하게 행사를 진행한다고 7일 밝혔다. 우체국 알뜰폰은 합리적인 요금으로 이동통신 서비스를 이용할 수 있는 서비스다. 전국 우체국 창구와 인터넷우체국에서 가입할 수 있다."
+      "date": "2026.12.06",
+      "link": "https://zdnet.co.kr/view/?no=20261207145135",
+      "summary": "동아에스트가 의료기관 대상 인공지능(AI) 솔루션 보급을 확대하며 디지털 헬스케어 사업 경쟁력 강화에 나선다. 동아에스티(동아ST)는 서울 본사에서 의료 IT기업 ‘도우’(DOU)와 AI 솔루션 독점판매계약을 체결했다고 7일 밝혔다."
     },
     {
       "id": 6,
       "number": "06",
-      "title": "한 곳에 기댄 인증 체계, 구글 오센티케이터 장애가 남긴 경고",
+      "title": "AWS, “AI 비용 줄이려면 최첨단 모델 고집 말아야”…오픈 웨이트 모델 에르고 공개",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.05",
-      "link": "https://www.itworld.co.kr/article/4256573/%ED%95%9C-%EA%B3%B3%EC%97%90-%EA%B8%B0%EB%8C%84-%EC%9D%B8%EC%A6%9D-%EC%B2%B4%EA%B3%84-%EA%B5%AC%EA%B8%80-%EC%98%A4%EC%84%BC%ED%8B%B0%EC%BC%80%EC%9D%B4%ED%84%B0-%EC%9E%A5%EC%95%A0%EA%B0%80-%EB%82%A8.html",
-      "summary": "구글은 이번 장애가 iOS 27 사용자의 1% 미만에 영향을 줬다고 밝혔지만 업계에서는 규모보다 영향받은 대상이 더 중요하다는 지적이 나왔다. Credit: Shutterstock 구글 오센티케이터 앱이 월요일 일부 iOS 사용자에게서 작동을 멈췄고, 일부 사용자는 핵심 애플리케이션에도 접근하지 못했다. 구글은 X에 올린 성명에서 최신 업데이트인 v5.2."
+      "date": "2026.12.06",
+      "link": "https://www.itworld.co.kr/article/4257136/aws-ai-%EB%B9%84%EC%9A%A9-%EC%A4%84%EC%9D%B4%EB%A0%A4%EB%A9%B4-%EC%B5%9C%EC%B2%A8%EB%8B%A8-%EB%AA%A8%EB%8D%B8-%EA%B3%A0%EC%A7%91-%EB%A7%90%EC%95%84%EC%95%BC%EC%98%A4%ED%94%88-%EC%9B%A8.html",
+      "summary": "AWS가 리인벤트에서 토큰 비용은 낮추고 속도는 높인 오픈 웨이트 AI 모델 에르고를 공개했다. Credit: Andrey_Popov / Shutterstock AI를 생산적으로 활용하는 데 언제나 최고 수준의 프런티어 모델이 필요한 것은 아니다. 때로는 충분히 괜찮은 AI 모델만으로도 업무를 해낼 수 있다."
     },
     {
       "id": 7,
       "number": "07",
-      "title": "“AI 도입 속도, 보안 앞질렀다”…세일포인트, 아이덴티티 보안 5년 과제를 1년으로 압축하라",
+      "title": "한 곳에 기댄 인증 체계, 구글 오센티케이터 장애가 남긴 경고",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.05",
-      "link": "https://www.itworld.co.kr/article/4256023/ai-%EB%8F%84%EC%9E%85-%EC%86%8D%EB%8F%84-%EB%B3%B4%EC%95%88-%EC%95%9E%EC%A7%88%EB%A0%80%EB%8B%A4%EC%84%B8%EC%9D%BC%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%95%84%EC%9D%B4%EB%8D%B4%ED%8B%B0.html",
-      "summary": "AI 에이전트가 실제 업무 환경에 빠르게 투입되고 있지만, 이를 통제할 보안 체계는 도입 속도를 따라가지 못하고 있다. Credit: SailPoint AI 에이전트가 기업 업무 환경 곳곳에 빠르게 도입되면서 보안의 초점이 방화벽에서 아이덴티티로 옮겨가고 있다."
+      "date": "2026.12.06",
+      "link": "https://www.itworld.co.kr/article/4256573/%ED%95%9C-%EA%B3%B3%EC%97%90-%EA%B8%B0%EB%8C%84-%EC%9D%B8%EC%A6%9D-%EC%B2%B4%EA%B3%84-%EA%B5%AC%EA%B8%80-%EC%98%A4%EC%84%BC%ED%8B%B0%EC%BC%80%EC%9D%B4%ED%84%B0-%EC%9E%A5%EC%95%A0%EA%B0%80-%EB%82%A8.html",
+      "summary": "구글은 이번 장애가 iOS 27 사용자의 1% 미만에 영향을 줬다고 밝혔지만 업계에서는 규모보다 영향받은 대상이 더 중요하다는 지적이 나왔다. Credit: Shutterstock 구글 오센티케이터 앱이 월요일 일부 iOS 사용자에게서 작동을 멈췄고, 일부 사용자는 핵심 애플리케이션에도 접근하지 못했다. 구글은 X에 올린 성명에서 최신 업데이트인 v5.2."
     },
     {
       "id": 8,
       "number": "08",
-      "title": "체험판 7,000개의 벽, 밸브가 넥스트 페스트 문을 닫은 이유",
+      "title": "“AI 도입 속도, 보안 앞질렀다”…세일포인트, 아이덴티티 보안 5년 과제를 1년으로 압축하라",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.05",
-      "link": "https://www.itworld.co.kr/article/4256012/%EC%B2%B4%ED%97%98%ED%8C%90-7000%EA%B0%9C%EC%9D%98-%EB%B2%BD-%EB%B0%B8%EB%B8%8C%EA%B0%80-%EB%84%A5%EC%8A%A4%ED%8A%B8-%ED%8E%98%EC%8A%A4%ED%8A%B8-%EB%AC%B8%EC%9D%84-%EB%8B%AB%EC%9D%80-%EC%9D%B4.html",
-      "summary": "밸브가 급증하는 신작 게임을 감당하지 못해 2월 스팀 넥스트 페스트를 취소했다. Credit: PCWorld 생성형 AI가 PC 게임의 가장 큰 즐거움 가운데 하나인 숨은 명작 발굴을 위협하고 있다."
+      "date": "2026.12.06",
+      "link": "https://www.itworld.co.kr/article/4256023/ai-%EB%8F%84%EC%9E%85-%EC%86%8D%EB%8F%84-%EB%B3%B4%EC%95%88-%EC%95%9E%EC%A7%88%EB%A0%80%EB%8B%A4%EC%84%B8%EC%9D%BC%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%95%84%EC%9D%B4%EB%8D%B4%ED%8B%B0.html",
+      "summary": "AI 에이전트가 실제 업무 환경에 빠르게 투입되고 있지만, 이를 통제할 보안 체계는 도입 속도를 따라가지 못하고 있다. Credit: SailPoint AI 에이전트가 기업 업무 환경 곳곳에 빠르게 도입되면서 보안의 초점이 방화벽에서 아이덴티티로 옮겨가고 있다."
     },
     {
       "id": 9,
       "number": "09",
-      "title": "다음 단계 학습의 관문으로 안전·보안 기준을 내건 앤트로픽",
+      "title": "체험판 7,000개의 벽, 밸브가 넥스트 페스트 문을 닫은 이유",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.05",
-      "link": "https://www.itworld.co.kr/article/4255467/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%94%84%EB%A1%A0%ED%8B%B0%EC%96%B4-%EB%AA%A8%EB%8D%B8-%EC%B6%9C%EC%8B%9C-%EC%A4%91%EB%8B%A8%ED%95%98%EA%B3%A0-ai-%EA%B7%9C%EC%A0%9C-%EB%A7%88%EB%A0%A8-%EC%B6%94.html",
-      "summary": "앤트로픽이 기술 인력 100명 이상을 보안 프로젝트로 전환 배치하고 있으며, 내부 보안 문제 1만 8,000건을 수정했다."
+      "date": "2026.12.06",
+      "link": "https://www.itworld.co.kr/article/4256012/%EC%B2%B4%ED%97%98%ED%8C%90-7000%EA%B0%9C%EC%9D%98-%EB%B2%BD-%EB%B0%B8%EB%B8%8C%EA%B0%80-%EB%84%A5%EC%8A%A4%ED%8A%B8-%ED%8E%98%EC%8A%A4%ED%8A%B8-%EB%AC%B8%EC%9D%84-%EB%8B%AB%EC%9D%80-%EC%9D%B4.html",
+      "summary": "밸브가 급증하는 신작 게임을 감당하지 못해 2월 스팀 넥스트 페스트를 취소했다. Credit: PCWorld 생성형 AI가 PC 게임의 가장 큰 즐거움 가운데 하나인 숨은 명작 발굴을 위협하고 있다."
     },
     {
       "id": 10,
       "number": "10",
-      "title": "데이터센터 건설 제동 앞에서 AI 컴퓨팅 비용을 다시 계산해야 하는 이유",
+      "title": "다음 단계 학습의 관문으로 안전·보안 기준을 내건 앤트로픽",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.05",
-      "link": "https://www.itworld.co.kr/article/4254928/it-%EB%A6%AC%EB%8D%94%EB%93%A4%EC%9D%80-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%84%BC%ED%84%B0%EC%97%90-%EB%8C%80%ED%95%9C-%EB%B0%98%EB%B0%9C%EC%97%90-%EB%8C%80%EB%B9%84%ED%95%9C-%EA%B3%84%ED%9A%8D%EC%9D%84.html",
-      "summary": "분석가들은 데이터 센터 개발 속도가 둔화되면 클라우드 용량, AI 모델 가격, 그리고 기업 도입에 영향을 미칠 것이라고 전망한다."
+      "date": "2026.12.06",
+      "link": "https://www.itworld.co.kr/article/4255467/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%94%84%EB%A1%A0%ED%8B%B0%EC%96%B4-%EB%AA%A8%EB%8D%B8-%EC%B6%9C%EC%8B%9C-%EC%A4%91%EB%8B%A8%ED%95%98%EA%B3%A0-ai-%EA%B7%9C%EC%A0%9C-%EB%A7%88%EB%A0%A8-%EC%B6%94.html",
+      "summary": "앤트로픽이 기술 인력 100명 이상을 보안 프로젝트로 전환 배치하고 있으며, 내부 보안 문제 1만 8,000건을 수정했다."
     }
   ]
 }
