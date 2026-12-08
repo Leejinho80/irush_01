@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-07T06:07:17.160Z",
-  "collectionDate": "2026.12.06",
-  "displayDate": "2026.12.07",
+  "updatedAt": "2026-12-08T09:45:34.322Z",
+  "collectionDate": "2026.12.07",
+  "displayDate": "2026.12.08",
   "totalCount": 10,
   "sources": [
     "ZDNet Korea",
@@ -11,102 +11,102 @@
     {
       "id": 1,
       "number": "01",
-      "title": "크래프톤, 세계 3대 AI 학회 '뉴립스'서 논문 9편 채택",
+      "title": "[카드뉴스] 아파트 문 앞까지 배달이 막히면 누가 손해 볼까요",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.06",
-      "link": "https://zdnet.co.kr/view/?no=20261207145803",
-      "summary": "크래프톤이 대형 언어모델을 활용해 소형 언어모델을 효율적으로 개발하는 인공지능(AI) 기술로 세계적인 AI 학회에서 연구 성과를 인정받았다. 해당 기술을 자체 소형 언어모델 개발에 적용해 초기 학습 구간에서 필요한 연산량을 약 40% 줄였다."
+      "date": "2026.12.07",
+      "link": "https://zdnet.co.kr/view/?no=20261208101640",
+      "summary": "안녕하세요, AMEET 기자입니다. 청담동의 한 아파트가 아이들과 어르신이 다니는 길이 위험하다는 이유로 배달 오토바이의 단지 내 진입을 막았는데요, 이 때문에 배달이 얼마나 달라졌는지 살펴봤어요."
     },
     {
       "id": 2,
       "number": "02",
-      "title": "SOOP, 5명 이사로 승진…콘텐츠·플랫폼 사업 추진 속도↑",
+      "title": "건국대 조쌍구 교수팀, 미세중력 활용 상처 치유 줄기세포 제작 기술 개발",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.06",
-      "link": "https://zdnet.co.kr/view/?no=20261207104233",
-      "summary": "SOOP은 사업본부장 3명과 기술 부문 책임자 2명을 포함해 5명을 정기 임원 인사에서 이사로 승진시켰다. 콘텐츠 사업과 플랫폼 기술 현장을 이끌어 온 차세대 리더를 중용해 내년도 주요 사업 추진에 속도를 내는 데 초점을 두고 인사를 진행했다."
+      "date": "2026.12.07",
+      "link": "https://zdnet.co.kr/view/?no=20261208183637",
+      "summary": "건국대학교는 첨단바이오공학부 조쌍구 교수(스템엑소원 대표) 연구팀이 스템엑소원과 함께 우주 미세중력 환경을 모사한 3차원 배양 기술을 활용해 증식력과 상처 치유 효과를 높인 고기능성 줄기세포 제작 기술을 개발했다고 8일 밝혔다."
     },
     {
       "id": 3,
       "number": "03",
-      "title": "트러스테이, 일신건영 휴먼빌에 주거플랫폼 ‘노크타운’ 도입 협약",
+      "title": "인스피언, SAP 암호화 솔루션에 PQC 적용",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.06",
-      "link": "https://zdnet.co.kr/view/?no=20261207145713",
-      "summary": "트러스테이가 일신건영과 주거 브랜드 '휴먼빌' 단지에 주거플랫폼 '노크타운'을 도입하기 위한 업무협약(MOU)을 지난달 24일 체결했다. 7일 회사에 따르면, 이번 협약으로 트러스테이의 주거 플랫폼 노크타운과 커뮤니티 운영관리 솔루션 '노크존'이 일신건영 휴먼빌의 분양·입주 현장에 적용된다."
+      "date": "2026.12.07",
+      "link": "https://zdnet.co.kr/view/?no=20261208170526",
+      "summary": "인스피언이 SAP 데이터 암호화 솔루션 '비즈인사이더 엔디비(BizInsider EnDB)'에 양자내성암호(PQC, Post-Quantum Cryptography) 표준 알고리즘인 ML-KEM과 ML-DSA를 적용했다. 기존에 암호화된 데이터를 일괄 재암호화하지 않고도 단계적으로 PQC로 전환할 수 있도록 설계했다."
     },
     {
       "id": 4,
       "number": "04",
-      "title": "이퀄베리 앞세운 부스터스, 5000만불 수출의 탑 수상",
+      "title": "국립중앙박물관, 3D 기술로 신라 금동관 장식 복원…보존과학 연구 공개",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.06",
-      "link": "https://zdnet.co.kr/view/?no=20261207141547",
-      "summary": "브랜드 커머스 기업 부스터스가 스킨케어 브랜드 이퀄베리를 앞세워 수출 규모를 확대하고 있다. 미국 아마존에서 쌓은 브랜드 인지도를 바탕으로 미국과 영국의 주요 오프라인 유통채널에도 잇달아 진출하며 해외 사업 기반을 넓히고 있다."
+      "date": "2026.12.07",
+      "link": "https://zdnet.co.kr/view/?no=20261208182921",
+      "summary": "국립중앙박물관이 3차원(3D) 디지털 기술과 비파괴 분석 등 과학기술을 활용한 문화유산 보존·복원 연구 성과를 공개했다. 국립중앙박물관은 보존과학 분야 등재 학술지 '박물관 보존과학' 제36집을 발간했다고 8일 밝혔다."
     },
     {
       "id": 5,
       "number": "05",
-      "title": "동아ST, 도우와 AI 솔루션 독점판매계약",
+      "title": "클라우드플레어 \"내년까지 PQC 전환\"",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.06",
-      "link": "https://zdnet.co.kr/view/?no=20261207145135",
-      "summary": "동아에스트가 의료기관 대상 인공지능(AI) 솔루션 보급을 확대하며 디지털 헬스케어 사업 경쟁력 강화에 나선다. 동아에스티(동아ST)는 서울 본사에서 의료 IT기업 ‘도우’(DOU)와 AI 솔루션 독점판매계약을 체결했다고 7일 밝혔다."
+      "date": "2026.12.07",
+      "link": "https://zdnet.co.kr/view/?no=20261208170842",
+      "summary": "클라우드플레어가 양자내성암호(PQC, Post-Quantum Cryptography) 전환 완료 목표를 2029년에서 내년으로 2년 앞당긴다. 클라우드플레어는 전환 계획 가속화로 자체 인프라뿐 아니라 업계 전반의 PQC 전환도 지원할 계획이라고 8일 밝혔다. 클라우드플레어 로고."
     },
     {
       "id": 6,
       "number": "06",
-      "title": "AWS, “AI 비용 줄이려면 최첨단 모델 고집 말아야”…오픈 웨이트 모델 에르고 공개",
+      "title": "대규모 AI 모델 로컬 구동의 새 해법, 미니 데스크톱",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.06",
-      "link": "https://www.itworld.co.kr/article/4257136/aws-ai-%EB%B9%84%EC%9A%A9-%EC%A4%84%EC%9D%B4%EB%A0%A4%EB%A9%B4-%EC%B5%9C%EC%B2%A8%EB%8B%A8-%EB%AA%A8%EB%8D%B8-%EA%B3%A0%EC%A7%91-%EB%A7%90%EC%95%84%EC%95%BC%EC%98%A4%ED%94%88-%EC%9B%A8.html",
-      "summary": "AWS가 리인벤트에서 토큰 비용은 낮추고 속도는 높인 오픈 웨이트 AI 모델 에르고를 공개했다. Credit: Andrey_Popov / Shutterstock AI를 생산적으로 활용하는 데 언제나 최고 수준의 프런티어 모델이 필요한 것은 아니다. 때로는 충분히 괜찮은 AI 모델만으로도 업무를 해낼 수 있다."
+      "date": "2026.12.07",
+      "link": "https://www.itworld.co.kr/article/4257754/%EB%8C%80%EA%B7%9C%EB%AA%A8-ai-%EB%AA%A8%EB%8D%B8-%EB%A1%9C%EC%BB%AC-%EA%B5%AC%EB%8F%99%EC%9D%98-%EC%83%88-%ED%95%B4%EB%B2%95-%EB%AF%B8%EB%8B%88-%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%86%B1.html",
+      "summary": "애널리스트는 값비싼 메모리를 공유하면서 여러 모델을 동시에 돌릴 수 있는 소형 데스크톱이 기업에 더 나은 투자라고 분석했다. Credit: Apple 오픈AI CEO 샘 올트먼은 최근 PC 메모리가 작동 시간의 95% 동안 놀고 있어 낭비이며, 희소한 자원인 메모리는 공유할 수 있는 클라우드에서 쓰는 편이 낫다고 주장해 논란을 일으켰다."
     },
     {
       "id": 7,
       "number": "07",
-      "title": "한 곳에 기댄 인증 체계, 구글 오센티케이터 장애가 남긴 경고",
+      "title": "양자내성암호 전환 시한, 2030년에서 2027년으로 앞당긴 AI 연구소들",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.06",
-      "link": "https://www.itworld.co.kr/article/4256573/%ED%95%9C-%EA%B3%B3%EC%97%90-%EA%B8%B0%EB%8C%84-%EC%9D%B8%EC%A6%9D-%EC%B2%B4%EA%B3%84-%EA%B5%AC%EA%B8%80-%EC%98%A4%EC%84%BC%ED%8B%B0%EC%BC%80%EC%9D%B4%ED%84%B0-%EC%9E%A5%EC%95%A0%EA%B0%80-%EB%82%A8.html",
-      "summary": "구글은 이번 장애가 iOS 27 사용자의 1% 미만에 영향을 줬다고 밝혔지만 업계에서는 규모보다 영향받은 대상이 더 중요하다는 지적이 나왔다. Credit: Shutterstock 구글 오센티케이터 앱이 월요일 일부 iOS 사용자에게서 작동을 멈췄고, 일부 사용자는 핵심 애플리케이션에도 접근하지 못했다. 구글은 X에 올린 성명에서 최신 업데이트인 v5.2."
+      "date": "2026.12.07",
+      "link": "https://www.itworld.co.kr/article/4257745/%EC%96%91%EC%9E%90%EB%82%B4%EC%84%B1%EC%95%94%ED%98%B8-%EC%A0%84%ED%99%98-%EC%8B%9C%ED%95%9C-2030%EB%85%84%EC%97%90%EC%84%9C-2027%EB%85%84%EC%9C%BC%EB%A1%9C-%EC%95%9E%EB%8B%B9%EA%B8%B4-ai-%EC%97%B0.html",
+      "summary": "각국 정부 로드맵은 여전히 2030년 이후를 가리키지만, 오픈AI, 앤트로픽, 구글, 마이크로소프트, 클라우드플레어는 기업이 대비할 시간이 훨씬 짧을 수 있다는 신호를 보내고 있다. Credit: Apichatn / Shutterstock 기업이 이제 양자내성암호를 둘러싸고 서로 경쟁하는 시계 두 개를 마주하고 있다."
     },
     {
       "id": 8,
       "number": "08",
-      "title": "“AI 도입 속도, 보안 앞질렀다”…세일포인트, 아이덴티티 보안 5년 과제를 1년으로 압축하라",
+      "title": "FBI, “AI 공격엔 선(先) 자동 대응·후(後) 검토”…미 정부 차원 첫 공식 권고",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.06",
-      "link": "https://www.itworld.co.kr/article/4256023/ai-%EB%8F%84%EC%9E%85-%EC%86%8D%EB%8F%84-%EB%B3%B4%EC%95%88-%EC%95%9E%EC%A7%88%EB%A0%80%EB%8B%A4%EC%84%B8%EC%9D%BC%ED%8F%AC%EC%9D%B8%ED%8A%B8-%EC%95%84%EC%9D%B4%EB%8D%B4%ED%8B%B0.html",
-      "summary": "AI 에이전트가 실제 업무 환경에 빠르게 투입되고 있지만, 이를 통제할 보안 체계는 도입 속도를 따라가지 못하고 있다. Credit: SailPoint AI 에이전트가 기업 업무 환경 곳곳에 빠르게 도입되면서 보안의 초점이 방화벽에서 아이덴티티로 옮겨가고 있다."
+      "date": "2026.12.07",
+      "link": "https://www.itworld.co.kr/article/4257739/fbi-ai-%EA%B3%B5%EA%B2%A9%EC%97%94-%EC%84%A0%E5%85%88-%EC%9E%90%EB%8F%99-%EB%8C%80%EC%9D%91%C2%B7%ED%9B%84%E5%BE%8C-%EA%B2%80%ED%86%A0%EB%AF%B8-%EC%A0%95%EB%B6%80-%EC%B0%A8%EC%9B%90.html",
+      "summary": "FBI가 AI 기반 공격의 속도를 이유로 보안 담당자의 사후 검토 중심 대응 체계를 제시했다. Credit: Ralf Liebhold/shutterstock.com 미국 연방수사국(FBI)이 토요일 CISO에게 AI 기반 공격에 대한 대응을 자동화하고, 사람은 사후에 활동을 검토하라고 권고하는 보안 권고문을 발표했다."
     },
     {
       "id": 9,
       "number": "09",
-      "title": "체험판 7,000개의 벽, 밸브가 넥스트 페스트 문을 닫은 이유",
+      "title": "AWS, “AI 비용 줄이려면 최첨단 모델 고집 말아야”…오픈 웨이트 모델 에르고 공개",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.06",
-      "link": "https://www.itworld.co.kr/article/4256012/%EC%B2%B4%ED%97%98%ED%8C%90-7000%EA%B0%9C%EC%9D%98-%EB%B2%BD-%EB%B0%B8%EB%B8%8C%EA%B0%80-%EB%84%A5%EC%8A%A4%ED%8A%B8-%ED%8E%98%EC%8A%A4%ED%8A%B8-%EB%AC%B8%EC%9D%84-%EB%8B%AB%EC%9D%80-%EC%9D%B4.html",
-      "summary": "밸브가 급증하는 신작 게임을 감당하지 못해 2월 스팀 넥스트 페스트를 취소했다. Credit: PCWorld 생성형 AI가 PC 게임의 가장 큰 즐거움 가운데 하나인 숨은 명작 발굴을 위협하고 있다."
+      "date": "2026.12.07",
+      "link": "https://www.itworld.co.kr/article/4257136/aws-ai-%EB%B9%84%EC%9A%A9-%EC%A4%84%EC%9D%B4%EB%A0%A4%EB%A9%B4-%EC%B5%9C%EC%B2%A8%EB%8B%A8-%EB%AA%A8%EB%8D%B8-%EA%B3%A0%EC%A7%91-%EB%A7%90%EC%95%84%EC%95%BC%EC%98%A4%ED%94%88-%EC%9B%A8.html",
+      "summary": "AWS가 리인벤트에서 토큰 비용은 낮추고 속도는 높인 오픈 웨이트 AI 모델 에르고를 공개했다. Credit: Andrey_Popov / Shutterstock AI를 생산적으로 활용하는 데 언제나 최고 수준의 프런티어 모델이 필요한 것은 아니다. 때로는 충분히 괜찮은 AI 모델만으로도 업무를 해낼 수 있다."
     },
     {
       "id": 10,
       "number": "10",
-      "title": "다음 단계 학습의 관문으로 안전·보안 기준을 내건 앤트로픽",
+      "title": "한 곳에 기댄 인증 체계, 구글 오센티케이터 장애가 남긴 경고",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.06",
-      "link": "https://www.itworld.co.kr/article/4255467/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%94%84%EB%A1%A0%ED%8B%B0%EC%96%B4-%EB%AA%A8%EB%8D%B8-%EC%B6%9C%EC%8B%9C-%EC%A4%91%EB%8B%A8%ED%95%98%EA%B3%A0-ai-%EA%B7%9C%EC%A0%9C-%EB%A7%88%EB%A0%A8-%EC%B6%94.html",
-      "summary": "앤트로픽이 기술 인력 100명 이상을 보안 프로젝트로 전환 배치하고 있으며, 내부 보안 문제 1만 8,000건을 수정했다."
+      "date": "2026.12.07",
+      "link": "https://www.itworld.co.kr/article/4256573/%ED%95%9C-%EA%B3%B3%EC%97%90-%EA%B8%B0%EB%8C%84-%EC%9D%B8%EC%A6%9D-%EC%B2%B4%EA%B3%84-%EA%B5%AC%EA%B8%80-%EC%98%A4%EC%84%BC%ED%8B%B0%EC%BC%80%EC%9D%B4%ED%84%B0-%EC%9E%A5%EC%95%A0%EA%B0%80-%EB%82%A8.html",
+      "summary": "구글은 이번 장애가 iOS 27 사용자의 1% 미만에 영향을 줬다고 밝혔지만 업계에서는 규모보다 영향받은 대상이 더 중요하다는 지적이 나왔다. Credit: Shutterstock 구글 오센티케이터 앱이 월요일 일부 iOS 사용자에게서 작동을 멈췄고, 일부 사용자는 핵심 애플리케이션에도 접근하지 못했다. 구글은 X에 올린 성명에서 최신 업데이트인 v5.2."
     }
   ]
 }
