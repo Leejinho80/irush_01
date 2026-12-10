@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T09:33:57.930Z",
-  "collectionDate": "2026.12.08",
-  "displayDate": "2026.12.09",
+  "updatedAt": "2026-12-10T12:54:58.206Z",
+  "collectionDate": "2026.12.09",
+  "displayDate": "2026.12.10",
   "totalCount": 10,
   "sources": [
     "ZDNet Korea",
@@ -11,102 +11,102 @@
     {
       "id": 1,
       "number": "01",
-      "title": "인크로스, 메타 광고 어워즈 2관왕 달성",
+      "title": "[카드뉴스] 간병비도 건강보험 적용하지만 120일 뒤엔 비싸진대요",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.08",
-      "link": "https://zdnet.co.kr/view/?no=20261209182427",
-      "summary": "인크로스가 데이터 기반 광고 최적화와 브랜딩 전략의 성과를 인정받아 메타 어워즈에서 2관왕에 올랐다. 인크로스는 메타(Meta) 주최 메타 에이전시 퍼스트 어워즈 코리아 2026(MAFA 2026)에서 2개 부문을 수상하며, 8년 연속 수상했다고 9일 밝혔다. 메타는 지난 8일 서울 강남구 웨스틴 서울 파르나스에서 시상식을 열었다."
+      "date": "2026.12.09",
+      "link": "https://zdnet.co.kr/view/?no=20261210095037",
+      "summary": "안녕하세요, AMEET 기자입니다. 요양병원에 계신 가족 때문에 간병비가 걱정이셨다면 이번 소식에 귀 기울여 보세요. 지금은 간병비를 전부 환자가 부담하지만, 이르면 2027년 2분기부터 요양병원 335곳에서 간병비에 건강보험이 적용돼요."
     },
     {
       "id": 2,
       "number": "02",
-      "title": "수자원공사, AI·디지털트윈 물관리 일본 방재 현장 적용 확대",
+      "title": "잡플래닛, 개인회원에게 '패스트파이브 크레딧' 더 준다",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.08",
-      "link": "https://zdnet.co.kr/view/?no=20261209181725",
-      "summary": "수자원공사가 인공지능(AI)·디지털트윈 물관리 기술로 일본 방재 현장 적용 무대를 넓힌다. 한국수자원공사(K-water·사장 양승조)는 9일 시부타니 나오키 일본 NTT동일본주식회사(NTTeast) 최고경영자(CEO)와 첫 공식 면담을 갖고 AI·디지털트윈 기반 물관리 협력 방안을 논의했다."
+      "date": "2026.12.09",
+      "link": "https://zdnet.co.kr/view/?no=20261210191044",
+      "summary": "잡플래닛이 패스트파이브와 제휴를 맺고 회원에게 패스트파이브 '크레딧 멤버십' 추가 혜택을 제공한다. 공유오피스 기업과의 첫 협업을 통해 기존 채용·기업정보를 넘어 직장인의 업무 환경까지 서비스 접점을 넓힌다."
     },
     {
       "id": 3,
       "number": "03",
-      "title": "플랙트 품었던 삼성전자, 1년 만에 더 큰 모덱서스 인수...왜?",
+      "title": "통신·플랫폼 이용자 피해 구제, 문턱 낮아진다",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.08",
-      "link": "https://zdnet.co.kr/view/?no=20261207135430",
-      "summary": "삼성전자가 미국법인 삼성전자 아메리카(SEA)를 통해 미국 공조·냉각 전문기업 모덱서스 솔루션스(구 모딘 매뉴팩처링) 지분 100%를 144억6000만달러(약 19조200억원)에 인수하기로 했다."
+      "date": "2026.12.09",
+      "link": "https://zdnet.co.kr/view/?no=20261210180534",
+      "summary": "통신·플랫폼 사업자가 자발적인 이용자 피해 구제 방안을 내놓고 방송미디어통신위원회가 이를 수용하면 제재 절차를 종결할 수 있도록 하는 ‘전기통신사업법 개정안’이 국회 본회의 표결만 남겨두게 됐다. 지난 8일 법제사법위원회를 통과한 이 법안은 소송 등 긴 분쟁 없이도 이용자가 신속히 직접 보상받을 길을 넓히는 것이 핵심이다."
     },
     {
       "id": 4,
       "number": "04",
-      "title": "넷마블네오 진성건 실장, 대한민국 콘텐츠대상 대통령표창 수상",
+      "title": "수십억 들여 AI 도입해도 성과가 제자리인 이유와 해법",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.08",
-      "link": "https://zdnet.co.kr/view/?no=20261209180310",
-      "summary": "넷마블네오 진성건 실장이 국내 인기 지식재산권(IP)을 활용한 게임 개발과 글로벌 흥행 성과를 바탕으로 게임산업 발전에 기여한 공로를 인정받았다. 넷마블(대표 김병규)은 자회사 넷마블네오의 진성건 실장이 '2026 대한민국 콘텐츠대상' 게임산업발전유공 부문에서 대통령표창을 수상했다고 9일 밝혔다."
+      "date": "2026.12.09",
+      "link": "https://zdnet.co.kr/view/?no=20261210182524",
+      "summary": "기업들의 인공지능 전환(AX)이 가속화하고 있지만 정작 현장에서 실질적인 성과를 거두는 데 어려움을 겪는 기업들이 적지 않다. 막대한 비용을 들여 AI 시스템을 구축하고도 유지보수에 어려움을 겪거나 구성원들의 참여를 이끌어내지 못해 기존 업무 방식으로 회귀하는 사례가 발생하고 있어서다."
     },
     {
       "id": 5,
       "number": "05",
-      "title": "무신사 \"올리브영, 공정위 제재 전력 돌아봐야\"",
+      "title": "롯데·한화·DL, 여수 석화사업 통합 추진…지분 3분의 1씩 보유",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.08",
-      "link": "https://zdnet.co.kr/view/?no=20261209170457",
-      "summary": "뷰티 브랜드 입점 방해 의혹을 둘러싼 무신사와 CJ올리브영의 다툼이 격화되고 있다. 올리브영이 무신사의 의혹 제기를 '일방적 여론 몰이'로 규정하며 강하게 반박하자, 무신사가 올리브영의 과거 공정거래위원회 제재 전력과 근접 출점 사례를 거론하며 재반박에 나선 탓이다."
+      "date": "2026.12.09",
+      "link": "https://zdnet.co.kr/view/?no=20261210182333",
+      "summary": "롯데케미칼과 한화솔루션, DL케미칼이 여수 석유화학 사업을 한데 모아 공동 운영하는 통합법인 설립을 추진한다. 여천NCC를 중심으로 생산체계를 재편하고 기존 차입금을 정리해 공급과잉에 대응한다는 구상이다. 3사는 10일 공시를 통해 여수 사업재편을 위한 총괄계약과 통합법인 관련 주주간계약 체결을 이사회에서 승인했다고 밝혔다."
     },
     {
       "id": 6,
       "number": "06",
-      "title": "앤트로픽, 클로드 이용한 암호 공격 개발 금지 조항 신설",
+      "title": "불어나는 AI 청구서, 효과적으로 관리하는 7가지 방법",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.08",
-      "link": "https://www.itworld.co.kr/article/4258212/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%95%94%ED%98%B8-%EA%B3%B5%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%EA%B8%88%EC%A7%80-%EC%A1%B0%ED%95%AD-%EC%8B%A0.html",
-      "summary": "앤트로픽이 사용 정책에 암호 기술을 해독하는 새로운 방법을 개발하거나 관련 수학 문제를 푸는 데 클로드를 쓰지 못하도록 막는 조항을 추가했다."
+      "date": "2026.12.09",
+      "link": "https://www.itworld.co.kr/article/4258920/%EB%B6%88%EC%96%B4%EB%82%98%EB%8A%94-ai-%EC%B2%AD%EA%B5%AC%EC%84%9C-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9C%BC%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%98%EB%8A%94-7%EA%B0%80%EC%A7%80-%EB%B0%A9%EB%B2%95.html",
+      "summary": "토큰 단가가 내려가는데도 기업의 AI 전체 지출은 늘고 있어, 많은 기업 리더십이 혁신 속도를 늦추지 않으면서 비용을 줄일 방법을 찾고 있다. Credit: Andrey_Popov / Shutterstock 2026년 초 많은 기업은 더 많은 AI 실험을 운영 환경으로 옮기고 일정 수준의 투자수익률을 입증하는 데 주력했다."
     },
     {
       "id": 7,
       "number": "07",
-      "title": "대규모 AI 모델 로컬 구동의 새 해법, 미니 데스크톱",
+      "title": "앤트로픽, 클로드 이용한 암호 공격 개발 금지 조항 신설",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.08",
-      "link": "https://www.itworld.co.kr/article/4257754/%EB%8C%80%EA%B7%9C%EB%AA%A8-ai-%EB%AA%A8%EB%8D%B8-%EB%A1%9C%EC%BB%AC-%EA%B5%AC%EB%8F%99%EC%9D%98-%EC%83%88-%ED%95%B4%EB%B2%95-%EB%AF%B8%EB%8B%88-%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%86%B1.html",
-      "summary": "애널리스트는 값비싼 메모리를 공유하면서 여러 모델을 동시에 돌릴 수 있는 소형 데스크톱이 기업에 더 나은 투자라고 분석했다. Credit: Apple 오픈AI CEO 샘 올트먼은 최근 PC 메모리가 작동 시간의 95% 동안 놀고 있어 낭비이며, 희소한 자원인 메모리는 공유할 수 있는 클라우드에서 쓰는 편이 낫다고 주장해 논란을 일으켰다."
+      "date": "2026.12.09",
+      "link": "https://www.itworld.co.kr/article/4258212/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%95%94%ED%98%B8-%EA%B3%B5%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%EA%B8%88%EC%A7%80-%EC%A1%B0%ED%95%AD-%EC%8B%A0.html",
+      "summary": "앤트로픽이 사용 정책에 암호 기술을 해독하는 새로운 방법을 개발하거나 관련 수학 문제를 푸는 데 클로드를 쓰지 못하도록 막는 조항을 추가했다."
     },
     {
       "id": 8,
       "number": "08",
-      "title": "양자내성암호 전환 시한, 2030년에서 2027년으로 앞당긴 AI 연구소들",
+      "title": "대규모 AI 모델 로컬 구동의 새 해법, 미니 데스크톱",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.08",
-      "link": "https://www.itworld.co.kr/article/4257745/%EC%96%91%EC%9E%90%EB%82%B4%EC%84%B1%EC%95%94%ED%98%B8-%EC%A0%84%ED%99%98-%EC%8B%9C%ED%95%9C-2030%EB%85%84%EC%97%90%EC%84%9C-2027%EB%85%84%EC%9C%BC%EB%A1%9C-%EC%95%9E%EB%8B%B9%EA%B8%B4-ai-%EC%97%B0.html",
-      "summary": "각국 정부 로드맵은 여전히 2030년 이후를 가리키지만, 오픈AI, 앤트로픽, 구글, 마이크로소프트, 클라우드플레어는 기업이 대비할 시간이 훨씬 짧을 수 있다는 신호를 보내고 있다. Credit: Apichatn / Shutterstock 기업이 이제 양자내성암호를 둘러싸고 서로 경쟁하는 시계 두 개를 마주하고 있다."
+      "date": "2026.12.09",
+      "link": "https://www.itworld.co.kr/article/4257754/%EB%8C%80%EA%B7%9C%EB%AA%A8-ai-%EB%AA%A8%EB%8D%B8-%EB%A1%9C%EC%BB%AC-%EA%B5%AC%EB%8F%99%EC%9D%98-%EC%83%88-%ED%95%B4%EB%B2%95-%EB%AF%B8%EB%8B%88-%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%86%B1.html",
+      "summary": "애널리스트는 값비싼 메모리를 공유하면서 여러 모델을 동시에 돌릴 수 있는 소형 데스크톱이 기업에 더 나은 투자라고 분석했다. Credit: Apple 오픈AI CEO 샘 올트먼은 최근 PC 메모리가 작동 시간의 95% 동안 놀고 있어 낭비이며, 희소한 자원인 메모리는 공유할 수 있는 클라우드에서 쓰는 편이 낫다고 주장해 논란을 일으켰다."
     },
     {
       "id": 9,
       "number": "09",
-      "title": "FBI, “AI 공격엔 선(先) 자동 대응·후(後) 검토”…미 정부 차원 첫 공식 권고",
+      "title": "양자내성암호 전환 시한, 2030년에서 2027년으로 앞당긴 AI 연구소들",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.08",
-      "link": "https://www.itworld.co.kr/article/4257739/fbi-ai-%EA%B3%B5%EA%B2%A9%EC%97%94-%EC%84%A0%E5%85%88-%EC%9E%90%EB%8F%99-%EB%8C%80%EC%9D%91%C2%B7%ED%9B%84%E5%BE%8C-%EA%B2%80%ED%86%A0%EB%AF%B8-%EC%A0%95%EB%B6%80-%EC%B0%A8%EC%9B%90.html",
-      "summary": "FBI가 AI 기반 공격의 속도를 이유로 보안 담당자의 사후 검토 중심 대응 체계를 제시했다. Credit: Ralf Liebhold/shutterstock.com 미국 연방수사국(FBI)이 토요일 CISO에게 AI 기반 공격에 대한 대응을 자동화하고, 사람은 사후에 활동을 검토하라고 권고하는 보안 권고문을 발표했다."
+      "date": "2026.12.09",
+      "link": "https://www.itworld.co.kr/article/4257745/%EC%96%91%EC%9E%90%EB%82%B4%EC%84%B1%EC%95%94%ED%98%B8-%EC%A0%84%ED%99%98-%EC%8B%9C%ED%95%9C-2030%EB%85%84%EC%97%90%EC%84%9C-2027%EB%85%84%EC%9C%BC%EB%A1%9C-%EC%95%9E%EB%8B%B9%EA%B8%B4-ai-%EC%97%B0.html",
+      "summary": "각국 정부 로드맵은 여전히 2030년 이후를 가리키지만, 오픈AI, 앤트로픽, 구글, 마이크로소프트, 클라우드플레어는 기업이 대비할 시간이 훨씬 짧을 수 있다는 신호를 보내고 있다. Credit: Apichatn / Shutterstock 기업이 이제 양자내성암호를 둘러싸고 서로 경쟁하는 시계 두 개를 마주하고 있다."
     },
     {
       "id": 10,
       "number": "10",
-      "title": "AWS, “AI 비용 줄이려면 최첨단 모델 고집 말아야”…오픈 웨이트 모델 에르고 공개",
+      "title": "FBI, “AI 공격엔 선(先) 자동 대응·후(後) 검토”…미 정부 차원 첫 공식 권고",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.08",
-      "link": "https://www.itworld.co.kr/article/4257136/aws-ai-%EB%B9%84%EC%9A%A9-%EC%A4%84%EC%9D%B4%EB%A0%A4%EB%A9%B4-%EC%B5%9C%EC%B2%A8%EB%8B%A8-%EB%AA%A8%EB%8D%B8-%EA%B3%A0%EC%A7%91-%EB%A7%90%EC%95%84%EC%95%BC%EC%98%A4%ED%94%88-%EC%9B%A8.html",
-      "summary": "AWS가 리인벤트에서 토큰 비용은 낮추고 속도는 높인 오픈 웨이트 AI 모델 에르고를 공개했다. Credit: Andrey_Popov / Shutterstock AI를 생산적으로 활용하는 데 언제나 최고 수준의 프런티어 모델이 필요한 것은 아니다. 때로는 충분히 괜찮은 AI 모델만으로도 업무를 해낼 수 있다."
+      "date": "2026.12.09",
+      "link": "https://www.itworld.co.kr/article/4257739/fbi-ai-%EA%B3%B5%EA%B2%A9%EC%97%94-%EC%84%A0%E5%85%88-%EC%9E%90%EB%8F%99-%EB%8C%80%EC%9D%91%C2%B7%ED%9B%84%E5%BE%8C-%EA%B2%80%ED%86%A0%EB%AF%B8-%EC%A0%95%EB%B6%80-%EC%B0%A8%EC%9B%90.html",
+      "summary": "FBI가 AI 기반 공격의 속도를 이유로 보안 담당자의 사후 검토 중심 대응 체계를 제시했다. Credit: Ralf Liebhold/shutterstock.com 미국 연방수사국(FBI)이 토요일 CISO에게 AI 기반 공격에 대한 대응을 자동화하고, 사람은 사후에 활동을 검토하라고 권고하는 보안 권고문을 발표했다."
     }
   ]
 }
