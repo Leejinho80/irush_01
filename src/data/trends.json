@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T12:54:58.206Z",
-  "collectionDate": "2026.12.09",
-  "displayDate": "2026.12.10",
+  "updatedAt": "2026-12-11T13:36:51.600Z",
+  "collectionDate": "2026.12.10",
+  "displayDate": "2026.12.11",
   "totalCount": 10,
   "sources": [
     "ZDNet Korea",
@@ -11,102 +11,102 @@
     {
       "id": 1,
       "number": "01",
-      "title": "[카드뉴스] 간병비도 건강보험 적용하지만 120일 뒤엔 비싸진대요",
+      "title": "메타 뮤즈 출시 첫날 사용자 27만 명 몰려",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.09",
-      "link": "https://zdnet.co.kr/view/?no=20261210095037",
-      "summary": "안녕하세요, AMEET 기자입니다. 요양병원에 계신 가족 때문에 간병비가 걱정이셨다면 이번 소식에 귀 기울여 보세요. 지금은 간병비를 전부 환자가 부담하지만, 이르면 2027년 2분기부터 요양병원 335곳에서 간병비에 건강보험이 적용돼요."
+      "date": "2026.12.10",
+      "link": "https://zdnet.co.kr/view/?no=20261211212619",
+      "summary": "메타의 AI 에이전트 앱 '뮤즈'가 국내 출시 첫날 하루 사용자 27만 명을 모았고, 같은 날 AI 에이전트 앱 '피클'의 하루 사용자는 98만 명이었다. 앱과 결제 데이터 분석 솔루션 와이즈앱 리테일은 11일 한국인 안드로이드와 iOS 스마트폰 사용자를 표본 조사한 두 앱의 12월 10일 일간 이용 현황을 발표했다."
     },
     {
       "id": 2,
       "number": "02",
-      "title": "잡플래닛, 개인회원에게 '패스트파이브 크레딧' 더 준다",
+      "title": "[인사] 국토교통부",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.09",
-      "link": "https://zdnet.co.kr/view/?no=20261210191044",
-      "summary": "잡플래닛이 패스트파이브와 제휴를 맺고 회원에게 패스트파이브 '크레딧 멤버십' 추가 혜택을 제공한다. 공유오피스 기업과의 첫 협업을 통해 기존 채용·기업정보를 넘어 직장인의 업무 환경까지 서비스 접점을 넓힌다."
+      "date": "2026.12.10",
+      "link": "https://zdnet.co.kr/view/?no=20261211194756",
+      "summary": "◇국장급 전보 ▲대도시권광역교통위원회 광역교통정책국장 박정수 ▲대구경북통합신공항건설추진단장 김정희"
     },
     {
       "id": 3,
       "number": "03",
-      "title": "통신·플랫폼 이용자 피해 구제, 문턱 낮아진다",
+      "title": "[인사] 산업통상부",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.09",
-      "link": "https://zdnet.co.kr/view/?no=20261210180534",
-      "summary": "통신·플랫폼 사업자가 자발적인 이용자 피해 구제 방안을 내놓고 방송미디어통신위원회가 이를 수용하면 제재 절차를 종결할 수 있도록 하는 ‘전기통신사업법 개정안’이 국회 본회의 표결만 남겨두게 됐다. 지난 8일 법제사법위원회를 통과한 이 법안은 소송 등 긴 분쟁 없이도 이용자가 신속히 직접 보상받을 길을 넓히는 것이 핵심이다."
+      "date": "2026.12.10",
+      "link": "https://zdnet.co.kr/view/?no=20261211194250",
+      "summary": "◇국장급 전보 ▲통상협정정책관 고상미 ◇부이사관 승진 ▲국가기술표준원 시험인증정책과장 김정기 ◇과장급 전보 ▲산업인공지능정책과장 이정주 ▲자원안보정책과장 권순목 ▲국가기술표준원 표준정책과장 ▲국가기술표준원 제품안전정책과장 배진석 ◇과장급 승진 ▲산업재난담당관 정종윤 ◇팀장급 승진 ▲자원안전팀장 안근영"
     },
     {
       "id": 4,
       "number": "04",
-      "title": "수십억 들여 AI 도입해도 성과가 제자리인 이유와 해법",
+      "title": "고준위 방사성 폐기물 처분위한 안전성 평가 데이터 웹DB로 공개",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.09",
-      "link": "https://zdnet.co.kr/view/?no=20261210182524",
-      "summary": "기업들의 인공지능 전환(AX)이 가속화하고 있지만 정작 현장에서 실질적인 성과를 거두는 데 어려움을 겪는 기업들이 적지 않다. 막대한 비용을 들여 AI 시스템을 구축하고도 유지보수에 어려움을 겪거나 구성원들의 참여를 이끌어내지 못해 기존 업무 방식으로 회귀하는 사례가 발생하고 있어서다."
+      "date": "2026.12.10",
+      "link": "https://zdnet.co.kr/view/?no=20261211191219",
+      "summary": "한국원자력연구원은 고준위 방사성 폐기물 처분을 위한 안전성 평가 데이터인 ‘KAERI 핵종거동 지화학 통합 DB(KAERI-TDB·SDB·DDB)’를 구축, 일반에 웹으로 오픈한다고 11일 밝혔다. 핵종거동 지화학은 방사성 핵종이 토양·암석·지하수·해수 등 자연환경에서 어떻게 이동하고, 변화하며, 축적되는지를 지구화학적 관점에서 연구하는 분야를 말한다."
     },
     {
       "id": 5,
       "number": "05",
-      "title": "롯데·한화·DL, 여수 석화사업 통합 추진…지분 3분의 1씩 보유",
+      "title": "KISA, F5 AI·APM 취약점 2건 패치 권고",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.09",
-      "link": "https://zdnet.co.kr/view/?no=20261210182333",
-      "summary": "롯데케미칼과 한화솔루션, DL케미칼이 여수 석유화학 사업을 한데 모아 공동 운영하는 통합법인 설립을 추진한다. 여천NCC를 중심으로 생산체계를 재편하고 기존 차입금을 정리해 공급과잉에 대응한다는 구상이다. 3사는 10일 공시를 통해 여수 사업재편을 위한 총괄계약과 통합법인 관련 주주간계약 체결을 이사회에서 승인했다고 밝혔다."
+      "date": "2026.12.10",
+      "link": "https://zdnet.co.kr/view/?no=20261211131004",
+      "summary": "F5 AI 가드레일, F5 AI 레드팀에서 서버 측 요청 위조(SSRF) 취약점이 발견됐다. BIG-IP 액세스 정책 매니저(APM)에서는 평가 주입 취약점이 나왔다. 해당 버전을 쓰는 이용자는 업데이트를 적용해야 한다. 한국인터넷진흥원(KISA)은 이 같은 내용의 F5 제품 보안 업데이트 권고를 11일 발표했다."
     },
     {
       "id": 6,
       "number": "06",
-      "title": "불어나는 AI 청구서, 효과적으로 관리하는 7가지 방법",
+      "title": "계량기를 쥔 공급업체가 바꾸는 AI 에이전트 비용 계산법",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.09",
-      "link": "https://www.itworld.co.kr/article/4258920/%EB%B6%88%EC%96%B4%EB%82%98%EB%8A%94-ai-%EC%B2%AD%EA%B5%AC%EC%84%9C-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9C%BC%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%98%EB%8A%94-7%EA%B0%80%EC%A7%80-%EB%B0%A9%EB%B2%95.html",
-      "summary": "토큰 단가가 내려가는데도 기업의 AI 전체 지출은 늘고 있어, 많은 기업 리더십이 혁신 속도를 늦추지 않으면서 비용을 줄일 방법을 찾고 있다. Credit: Andrey_Popov / Shutterstock 2026년 초 많은 기업은 더 많은 AI 실험을 운영 환경으로 옮기고 일정 수준의 투자수익률을 입증하는 데 주력했다."
+      "date": "2026.12.10",
+      "link": "https://www.itworld.co.kr/article/4259528/ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%93%A4%EC%9D%B4-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%80%EA%B2%A9-%EC%B1%85%EC%A0%95-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EB%92%A4%ED%9D%94%EB%93%A4.html",
+      "summary": "복잡도의 기준을 공급업체가 정의하고 측정하는 구조에서 구매 기업은 계약 조건과 사용량 관리로 대응해야 한다. Credit: Ole.CNX / Shutterstock 예측 가능한 사용자 1인당 소프트웨어 라이선스가 AI 에이전트의 실제 업무량에 따라 비용을 지불하는 더 복잡한 방식에 자리를 내주고 있다."
     },
     {
       "id": 7,
       "number": "07",
-      "title": "앤트로픽, 클로드 이용한 암호 공격 개발 금지 조항 신설",
+      "title": "디지털 주권 바람 탄 오픈소스 오피스, 다운로드·기부 동반 급증",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.09",
-      "link": "https://www.itworld.co.kr/article/4258212/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%95%94%ED%98%B8-%EA%B3%B5%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%EA%B8%88%EC%A7%80-%EC%A1%B0%ED%95%AD-%EC%8B%A0.html",
-      "summary": "앤트로픽이 사용 정책에 암호 기술을 해독하는 새로운 방법을 개발하거나 관련 수학 문제를 푸는 데 클로드를 쓰지 못하도록 막는 조항을 추가했다."
+      "date": "2026.12.10",
+      "link": "https://www.itworld.co.kr/article/4259524/%EB%A6%AC%EB%B8%8C%EB%A0%88%EC%98%A4%ED%94%BC%EC%8A%A4-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%EC%88%98-%EC%8B%A0%EA%B8%B0%EB%A1%9D-%EA%B2%BD%EC%8B%A0.html",
+      "summary": "글로벌 지정학적 상황이 오픈소스와 개방형 표준에 대한 관심을 키우면서 리브레오피스 이용이 크게 늘었다. Credit: The Document Foundation 리브레오피스(LibreOffice)는 자사 오피스 제품군이 다운로드 수와 기부 건수 모두에서 신기록을 세웠다고 발표했다."
     },
     {
       "id": 8,
       "number": "08",
-      "title": "대규모 AI 모델 로컬 구동의 새 해법, 미니 데스크톱",
+      "title": "불어나는 AI 청구서, 효과적으로 관리하는 7가지 방법",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.09",
-      "link": "https://www.itworld.co.kr/article/4257754/%EB%8C%80%EA%B7%9C%EB%AA%A8-ai-%EB%AA%A8%EB%8D%B8-%EB%A1%9C%EC%BB%AC-%EA%B5%AC%EB%8F%99%EC%9D%98-%EC%83%88-%ED%95%B4%EB%B2%95-%EB%AF%B8%EB%8B%88-%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%86%B1.html",
-      "summary": "애널리스트는 값비싼 메모리를 공유하면서 여러 모델을 동시에 돌릴 수 있는 소형 데스크톱이 기업에 더 나은 투자라고 분석했다. Credit: Apple 오픈AI CEO 샘 올트먼은 최근 PC 메모리가 작동 시간의 95% 동안 놀고 있어 낭비이며, 희소한 자원인 메모리는 공유할 수 있는 클라우드에서 쓰는 편이 낫다고 주장해 논란을 일으켰다."
+      "date": "2026.12.10",
+      "link": "https://www.itworld.co.kr/article/4258920/%EB%B6%88%EC%96%B4%EB%82%98%EB%8A%94-ai-%EC%B2%AD%EA%B5%AC%EC%84%9C-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9C%BC%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%98%EB%8A%94-7%EA%B0%80%EC%A7%80-%EB%B0%A9%EB%B2%95.html",
+      "summary": "토큰 단가가 내려가는데도 기업의 AI 전체 지출은 늘고 있어, 많은 기업 리더십이 혁신 속도를 늦추지 않으면서 비용을 줄일 방법을 찾고 있다. Credit: Andrey_Popov / Shutterstock 2026년 초 많은 기업은 더 많은 AI 실험을 운영 환경으로 옮기고 일정 수준의 투자수익률을 입증하는 데 주력했다."
     },
     {
       "id": 9,
       "number": "09",
-      "title": "양자내성암호 전환 시한, 2030년에서 2027년으로 앞당긴 AI 연구소들",
+      "title": "앤트로픽, 클로드 이용한 암호 공격 개발 금지 조항 신설",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.09",
-      "link": "https://www.itworld.co.kr/article/4257745/%EC%96%91%EC%9E%90%EB%82%B4%EC%84%B1%EC%95%94%ED%98%B8-%EC%A0%84%ED%99%98-%EC%8B%9C%ED%95%9C-2030%EB%85%84%EC%97%90%EC%84%9C-2027%EB%85%84%EC%9C%BC%EB%A1%9C-%EC%95%9E%EB%8B%B9%EA%B8%B4-ai-%EC%97%B0.html",
-      "summary": "각국 정부 로드맵은 여전히 2030년 이후를 가리키지만, 오픈AI, 앤트로픽, 구글, 마이크로소프트, 클라우드플레어는 기업이 대비할 시간이 훨씬 짧을 수 있다는 신호를 보내고 있다. Credit: Apichatn / Shutterstock 기업이 이제 양자내성암호를 둘러싸고 서로 경쟁하는 시계 두 개를 마주하고 있다."
+      "date": "2026.12.10",
+      "link": "https://www.itworld.co.kr/article/4258212/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%95%94%ED%98%B8-%EA%B3%B5%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%EA%B8%88%EC%A7%80-%EC%A1%B0%ED%95%AD-%EC%8B%A0.html",
+      "summary": "앤트로픽이 사용 정책에 암호 기술을 해독하는 새로운 방법을 개발하거나 관련 수학 문제를 푸는 데 클로드를 쓰지 못하도록 막는 조항을 추가했다."
     },
     {
       "id": 10,
       "number": "10",
-      "title": "FBI, “AI 공격엔 선(先) 자동 대응·후(後) 검토”…미 정부 차원 첫 공식 권고",
+      "title": "대규모 AI 모델 로컬 구동의 새 해법, 미니 데스크톱",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.09",
-      "link": "https://www.itworld.co.kr/article/4257739/fbi-ai-%EA%B3%B5%EA%B2%A9%EC%97%94-%EC%84%A0%E5%85%88-%EC%9E%90%EB%8F%99-%EB%8C%80%EC%9D%91%C2%B7%ED%9B%84%E5%BE%8C-%EA%B2%80%ED%86%A0%EB%AF%B8-%EC%A0%95%EB%B6%80-%EC%B0%A8%EC%9B%90.html",
-      "summary": "FBI가 AI 기반 공격의 속도를 이유로 보안 담당자의 사후 검토 중심 대응 체계를 제시했다. Credit: Ralf Liebhold/shutterstock.com 미국 연방수사국(FBI)이 토요일 CISO에게 AI 기반 공격에 대한 대응을 자동화하고, 사람은 사후에 활동을 검토하라고 권고하는 보안 권고문을 발표했다."
+      "date": "2026.12.10",
+      "link": "https://www.itworld.co.kr/article/4257754/%EB%8C%80%EA%B7%9C%EB%AA%A8-ai-%EB%AA%A8%EB%8D%B8-%EB%A1%9C%EC%BB%AC-%EA%B5%AC%EB%8F%99%EC%9D%98-%EC%83%88-%ED%95%B4%EB%B2%95-%EB%AF%B8%EB%8B%88-%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%86%B1.html",
+      "summary": "애널리스트는 값비싼 메모리를 공유하면서 여러 모델을 동시에 돌릴 수 있는 소형 데스크톱이 기업에 더 나은 투자라고 분석했다. Credit: Apple 오픈AI CEO 샘 올트먼은 최근 PC 메모리가 작동 시간의 95% 동안 놀고 있어 낭비이며, 희소한 자원인 메모리는 공유할 수 있는 클라우드에서 쓰는 편이 낫다고 주장해 논란을 일으켰다."
     }
   ]
 }
