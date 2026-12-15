@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T12:22:36.416Z",
-  "collectionDate": "2026.12.13",
-  "displayDate": "2026.12.14",
+  "updatedAt": "2026-12-15T18:14:42.359Z",
+  "collectionDate": "2026.12.15",
+  "displayDate": "2026.12.16",
   "totalCount": 10,
   "sources": [
     "ZDNet Korea",
@@ -11,102 +11,102 @@
     {
       "id": 1,
       "number": "01",
-      "title": "스패로우, 'GITEX GLOBAL 2026' 참가…중동·아프리카 사업 확대 박차",
+      "title": "밤에 푹 자고 싶다면...낮에 해야 할 일이 있었다",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.13",
-      "link": "https://zdnet.co.kr/view/?no=20261214211858",
-      "summary": "애플리케이션 보안 전문 기업 스패로우(대표 장일수)가 8~11일 아랍에미리트 두바이에서 열린 ‘GITEX GLOBAL 2026(자이텍스 글로벌 2026)’에 참가했다. 이번 행사에서 스패로우는 소프트웨어(SW) 공급망 보안 솔루션을 소개하고 중동과 아프리카 지역 정부기관 및 금융기관과 접점을 넓히며 현지 시장 공략에 속도를 냈다."
+      "date": "2026.12.15",
+      "link": "https://zdnet.co.kr/view/?no=20261215231312",
+      "summary": "낮 동안 밝은 빛에 충분히 노출되고 일정한 빛 노출 패턴을 유지하는 것이 숙면에 도움이 될 수 있다는 연구 결과가 나왔다. 최근 과학전문매체 사이언스데일리에 따르면 영국 맨체스터대 연구진은 일상생활에서 빛에 노출되는 양과 패턴이 수면에 어떤 영향을 미치는지 분석했다. 연구 결과는 국제학술지 'npj 바이올로지컬 타이밍 앤 슬립'에 게재됐다."
     },
     {
       "id": 2,
       "number": "02",
-      "title": "[카드뉴스] 수능 끝난 고3, 집 계약서 읽을 줄 알까요",
+      "title": "\"1200억 사이버보안 모델 연계 사업 발진\"...내년 1월 '데이터 공급 컨소' 선정",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.13",
-      "link": "https://zdnet.co.kr/view/?no=20261214092915",
-      "summary": "안녕하세요, AMEET 기자입니다. 수능이 끝난 고3 학생들, 막상 졸업하면 바로 집 계약서와 알바 계약서를 마주하게 되는데요. 정부가 2026년 12월 11일, 수능 뒤 고3에게 생활법률을 가르치겠다고 발표했어요. 주택임대차 계약서 쓰는 법과 근로계약서 확인하는 법을 전문가가 학교로 직접 찾아와 실습으로 알려주는 방식이에요."
+      "date": "2026.12.15",
+      "link": "https://zdnet.co.kr/view/?no=20261215235131",
+      "summary": "과기정통부가 450억 규모 사이버보안 데이터 공급 컨소시엄 1곳을 내년 1월 선정, 협약까지 마친다. 특히 이 사업은 민간과 공공간 탄탄한 결합을 위해 매칭펀드 방식으로 진행, 민간부담금이 총 사업비의 30% 이상을 차지한다. 선정 컨소시엄은 악성코드, 침해사고 분석 및 대응, 보안관제 운영 등 7종 데이터를 필수로 확보, 공급해야 한다."
     },
     {
       "id": 3,
       "number": "03",
-      "title": "오픈놀, 우즈베키스탄 IT파크와 MOU",
+      "title": "애플워치가 대화까지 듣는다고?…애플, AI 기능 출시 연기",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.13",
-      "link": "https://zdnet.co.kr/view/?no=20261214204854",
-      "summary": "오픈놀(대표 권인택)이 우즈베키스탄의 IT·스타트업 육성 기관 ‘IT Park Uzbekistan’과 손잡고 한국과 우즈베키스탄 스타트업의 상호 시장 진출 지원에 나선다. 오픈놀은 지난 8일 IT Park Uzbekistan과 스타트업 생태계 협력을 위한 업무협약(MOU)을 체결했다고 밝혔다."
+      "date": "2026.12.15",
+      "link": "https://zdnet.co.kr/view/?no=20261215231604",
+      "summary": "애플이 스마트워치로 일상 속 대화를 듣고 주요 내용을 요약해 주는 인공지능(AI) 기능의 정식 출시를 무기한 연기했다. 이용자가 대화 내용을 일일이 기록하지 않아도 된다는 편의성에도 불구하고 주변 사람들의 개인정보를 침해할 수 있다는 우려가 제기되면서다."
     },
     {
       "id": 4,
       "number": "04",
-      "title": "이정현 숭실대 교수 연구팀, AI 보안기술로 6억 기술이전",
+      "title": "로그프레소 \"내년 목표는 에이전틱 완성·PaaS 출시\"",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.13",
-      "link": "https://zdnet.co.kr/view/?no=20261214204022",
-      "summary": "숭실대학교(총장 이윤재)는 AI소프트웨어학부 이정현 교수 연구팀이 생성형 인공지능(AI) 기반 악성코드 분석 연구를 통해 미국·유럽·일본에 특허를 출원하고, 총 6억 2700만 원 규모의 기술이전 계약 5건을 체결했다고 14일 밝혔다. 연구팀은 2024년 4월 과제 착수 이후 국제 특허 7건과 국내 특허 25건 등 총 32건의 특허를 출원했다."
+      "date": "2026.12.15",
+      "link": "https://zdnet.co.kr/view/?no=20261215183511",
+      "summary": "로그프레소가 인공지능(AI)으로 시스템 방어 체계의 허점을 먼저 찾아 탐지 규칙을 고치고, 사람보다 먼저 보안 패치까지 적용하는 '에이전틱 XDR' 완성을 내년 목표로 제시했다."
     },
     {
       "id": 5,
       "number": "05",
-      "title": "신세계라이브쇼핑, 크리스마스·연말 선물 할인 행사",
+      "title": "[카드뉴스] 청년 고용보험 가입자가 51개월째 줄었어요",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.13",
-      "link": "https://zdnet.co.kr/view/?no=20261214202139",
-      "summary": "신세계라이브쇼핑이 크리스마스와 연말연시 선물 수요를 잡기 위해 오는 31일까지 '홀리데이 에디트' 기획전을 운영한다고 14일 밝혔다. 행사 기간 고객에게는 3만원 이상 결제 시 사용할 수 있는 7% 할인 쿠폰을 매일 지급한다. 지정 상품을 5만원 이상 구매하면 최대 7%의 카드 할인도 제공한다."
+      "date": "2026.12.15",
+      "link": "https://zdnet.co.kr/view/?no=20261215093809",
+      "summary": "안녕하세요, AMEET 기자입니다. 요즘 AI 때문에 일자리가 대량으로 사라질 거라는 이야기 많이 들으셨죠? 그런데 현실에서는 그보다 먼저 '첫 일자리 문제'가 나타나고 있어요. 청년 고용보험 가입자가 51개월째 줄고 있는데요, 나이대별로 보면 줄어든 곳은 29세 이하뿐이에요. 일하는 청년이 해마다 줄고 있다는 뜻이고, 역대 최장 감소 기록이기도 해요."
     },
     {
       "id": 6,
       "number": "06",
-      "title": "계량기를 쥔 공급업체가 바꾸는 AI 에이전트 비용 계산법",
+      "title": "패치 몇 시간 만에 서버 1,600대 노린 IIS 네메시스 공격",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.13",
-      "link": "https://www.itworld.co.kr/article/4259528/ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%93%A4%EC%9D%B4-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%80%EA%B2%A9-%EC%B1%85%EC%A0%95-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EB%92%A4%ED%9D%94%EB%93%A4.html",
-      "summary": "복잡도의 기준을 공급업체가 정의하고 측정하는 구조에서 구매 기업은 계약 조건과 사용량 관리로 대응해야 한다. Credit: Ole.CNX / Shutterstock 예측 가능한 사용자 1인당 소프트웨어 라이선스가 AI 에이전트의 실제 업무량에 따라 비용을 지불하는 더 복잡한 방식에 자리를 내주고 있다."
+      "date": "2026.12.15",
+      "link": "https://www.itworld.co.kr/article/4260678/%ED%8C%A8%EC%B9%98-%EB%AA%87-%EC%8B%9C%EA%B0%84-%EB%A7%8C%EC%97%90-%EC%84%9C%EB%B2%84-1600%EB%8C%80-%EB%85%B8%EB%A6%B0-iis-%EB%84%A4%EB%A9%94%EC%8B%9C%EC%8A%A4-%EA%B3%B5%EA%B2%A9.html",
+      "summary": "마이크로소프트가 화요일 패치를 내놓은 지 몇 시간 만에 공격자가 IIS의 논리 오류 취약점 네메시스를 악용하기 시작했으며, 웹셸과 암호화폐 채굴 프로그램, 권한 상승 도구 배포와 자격 증명 탈취까지 확인됐다. Credit: T."
     },
     {
       "id": 7,
       "number": "07",
-      "title": "디지털 주권 바람 탄 오픈소스 오피스, 다운로드·기부 동반 급증",
+      "title": "계량기를 쥔 공급업체가 바꾸는 AI 에이전트 비용 계산법",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.13",
-      "link": "https://www.itworld.co.kr/article/4259524/%EB%A6%AC%EB%B8%8C%EB%A0%88%EC%98%A4%ED%94%BC%EC%8A%A4-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%EC%88%98-%EC%8B%A0%EA%B8%B0%EB%A1%9D-%EA%B2%BD%EC%8B%A0.html",
-      "summary": "글로벌 지정학적 상황이 오픈소스와 개방형 표준에 대한 관심을 키우면서 리브레오피스 이용이 크게 늘었다. Credit: The Document Foundation 리브레오피스(LibreOffice)는 자사 오피스 제품군이 다운로드 수와 기부 건수 모두에서 신기록을 세웠다고 발표했다."
+      "date": "2026.12.15",
+      "link": "https://www.itworld.co.kr/article/4259528/ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EB%93%A4%EC%9D%B4-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%80%EA%B2%A9-%EC%B1%85%EC%A0%95-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EB%92%A4%ED%9D%94%EB%93%A4.html",
+      "summary": "복잡도의 기준을 공급업체가 정의하고 측정하는 구조에서 구매 기업은 계약 조건과 사용량 관리로 대응해야 한다. Credit: Ole.CNX / Shutterstock 예측 가능한 사용자 1인당 소프트웨어 라이선스가 AI 에이전트의 실제 업무량에 따라 비용을 지불하는 더 복잡한 방식에 자리를 내주고 있다."
     },
     {
       "id": 8,
       "number": "08",
-      "title": "불어나는 AI 청구서, 효과적으로 관리하는 7가지 방법",
+      "title": "디지털 주권 바람 탄 오픈소스 오피스, 다운로드·기부 동반 급증",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.13",
-      "link": "https://www.itworld.co.kr/article/4258920/%EB%B6%88%EC%96%B4%EB%82%98%EB%8A%94-ai-%EC%B2%AD%EA%B5%AC%EC%84%9C-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9C%BC%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%98%EB%8A%94-7%EA%B0%80%EC%A7%80-%EB%B0%A9%EB%B2%95.html",
-      "summary": "토큰 단가가 내려가는데도 기업의 AI 전체 지출은 늘고 있어, 많은 기업 리더십이 혁신 속도를 늦추지 않으면서 비용을 줄일 방법을 찾고 있다. Credit: Andrey_Popov / Shutterstock 2026년 초 많은 기업은 더 많은 AI 실험을 운영 환경으로 옮기고 일정 수준의 투자수익률을 입증하는 데 주력했다."
+      "date": "2026.12.15",
+      "link": "https://www.itworld.co.kr/article/4259524/%EB%A6%AC%EB%B8%8C%EB%A0%88%EC%98%A4%ED%94%BC%EC%8A%A4-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-%EC%88%98-%EC%8B%A0%EA%B8%B0%EB%A1%9D-%EA%B2%BD%EC%8B%A0.html",
+      "summary": "글로벌 지정학적 상황이 오픈소스와 개방형 표준에 대한 관심을 키우면서 리브레오피스 이용이 크게 늘었다. Credit: The Document Foundation 리브레오피스(LibreOffice)는 자사 오피스 제품군이 다운로드 수와 기부 건수 모두에서 신기록을 세웠다고 발표했다."
     },
     {
       "id": 9,
       "number": "09",
-      "title": "앤트로픽, 클로드 이용한 암호 공격 개발 금지 조항 신설",
+      "title": "불어나는 AI 청구서, 효과적으로 관리하는 7가지 방법",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.13",
-      "link": "https://www.itworld.co.kr/article/4258212/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%95%94%ED%98%B8-%EA%B3%B5%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%EA%B8%88%EC%A7%80-%EC%A1%B0%ED%95%AD-%EC%8B%A0.html",
-      "summary": "앤트로픽이 사용 정책에 암호 기술을 해독하는 새로운 방법을 개발하거나 관련 수학 문제를 푸는 데 클로드를 쓰지 못하도록 막는 조항을 추가했다."
+      "date": "2026.12.15",
+      "link": "https://www.itworld.co.kr/article/4258920/%EB%B6%88%EC%96%B4%EB%82%98%EB%8A%94-ai-%EC%B2%AD%EA%B5%AC%EC%84%9C-%ED%9A%A8%EA%B3%BC%EC%A0%81%EC%9C%BC%EB%A1%9C-%EA%B4%80%EB%A6%AC%ED%95%98%EB%8A%94-7%EA%B0%80%EC%A7%80-%EB%B0%A9%EB%B2%95.html",
+      "summary": "토큰 단가가 내려가는데도 기업의 AI 전체 지출은 늘고 있어, 많은 기업 리더십이 혁신 속도를 늦추지 않으면서 비용을 줄일 방법을 찾고 있다. Credit: Andrey_Popov / Shutterstock 2026년 초 많은 기업은 더 많은 AI 실험을 운영 환경으로 옮기고 일정 수준의 투자수익률을 입증하는 데 주력했다."
     },
     {
       "id": 10,
       "number": "10",
-      "title": "대규모 AI 모델 로컬 구동의 새 해법, 미니 데스크톱",
+      "title": "앤트로픽, 클로드 이용한 암호 공격 개발 금지 조항 신설",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.13",
-      "link": "https://www.itworld.co.kr/article/4257754/%EB%8C%80%EA%B7%9C%EB%AA%A8-ai-%EB%AA%A8%EB%8D%B8-%EB%A1%9C%EC%BB%AC-%EA%B5%AC%EB%8F%99%EC%9D%98-%EC%83%88-%ED%95%B4%EB%B2%95-%EB%AF%B8%EB%8B%88-%EB%8D%B0%EC%8A%A4%ED%81%AC%ED%86%B1.html",
-      "summary": "애널리스트는 값비싼 메모리를 공유하면서 여러 모델을 동시에 돌릴 수 있는 소형 데스크톱이 기업에 더 나은 투자라고 분석했다. Credit: Apple 오픈AI CEO 샘 올트먼은 최근 PC 메모리가 작동 시간의 95% 동안 놀고 있어 낭비이며, 희소한 자원인 메모리는 공유할 수 있는 클라우드에서 쓰는 편이 낫다고 주장해 논란을 일으켰다."
+      "date": "2026.12.15",
+      "link": "https://www.itworld.co.kr/article/4258212/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD-%ED%81%B4%EB%A1%9C%EB%93%9C-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%95%94%ED%98%B8-%EA%B3%B5%EA%B2%A9-%EA%B0%9C%EB%B0%9C-%EA%B8%88%EC%A7%80-%EC%A1%B0%ED%95%AD-%EC%8B%A0.html",
+      "summary": "앤트로픽이 사용 정책에 암호 기술을 해독하는 새로운 방법을 개발하거나 관련 수학 문제를 푸는 데 클로드를 쓰지 못하도록 막는 조항을 추가했다."
     }
   ]
 }
