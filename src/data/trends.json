@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T05:30:17.145Z",
-  "collectionDate": "2026.12.21",
-  "displayDate": "2026.12.22",
+  "updatedAt": "2026-12-23T04:44:30.270Z",
+  "collectionDate": "2026.12.22",
+  "displayDate": "2026.12.23",
   "totalCount": 10,
   "sources": [
     "ZDNet Korea",
@@ -11,102 +11,102 @@
     {
       "id": 1,
       "number": "01",
-      "title": "과기정통부, SK브로드밴드 AIDC법인 분할 조건부 인가",
+      "title": "韓 플랫폼 규제 얼마나 세길래…\"20개국 중 3위\"",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.21",
-      "link": "https://zdnet.co.kr/view/?no=20261222142151",
-      "summary": "정부가 SK브로드밴드의 데이터센터와 해저케이블 사업 분할을 조건부로 인가했다. 성장사업 분리 이후에도 기존 통신사업 투자가 위축되지 않도록 5년간 4조1700억원 이상의 통신망 투자 의무를 부과했다. 과학기술정보통신부는 SK브로드밴드가 AI 인프라 전문기업 SK호라이즌 설립을 위해 지난 9월 신청한 기간통신사업자 분할을 조건부 인가했다고 22일 밝혔다."
+      "date": "2026.12.22",
+      "link": "https://zdnet.co.kr/view/?no=20261223132903",
+      "summary": "글로벌 기준으로 측정해 본 결과 20개국 중 한국의 디지털 플랫폼 규제 지수가 3위로 나타났다. 인프라, 콘텐츠·이용자 보호 등의 영역에서 한국의 점수가 가장 높은 것으로 집계됐으며, 그중에서도 진입 규제의 강도가 강한 모습을 보였다."
     },
     {
       "id": 2,
       "number": "02",
-      "title": "강진-광주 고속도로 24일 개통…30분대 생활권",
+      "title": "\"순환경제·환경, 일상의 선택으로”…한일 청년들이 생각하는 순환경제",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.21",
-      "link": "https://zdnet.co.kr/view/?no=20261222142033",
-      "summary": "국토교통부는 광주 도심과 강진군을 30분대 생활권으로 묶는 강진-광주 고속도로가 24일 오전 10시 개통한다고 22일 밝혔다. 강진-광주 고속도로는 완도-광주-아산-수원-파주 등을 연결하는 총연장 521km의 남북 연결노선이다."
+      "date": "2026.12.22",
+      "link": "https://zdnet.co.kr/view/?no=20261223133619",
+      "summary": "“순환경제는 물려줄 가치가 있는 고리입니다.” “사람들이 자연스럽고 즐겁게 참여할 수 있어야 합니다."
     },
     {
       "id": 3,
       "number": "03",
-      "title": "엘리스그룹, 세네갈 AI 전환센터 구축 사업 수주…아프리카 공략 확대",
+      "title": "일본 스타벅스 \"회원 웹서비스 부정접속 발생\"…개인정보 유출 우려",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.21",
-      "link": "https://zdnet.co.kr/view/?no=20261222141255",
-      "summary": "엘리스그룹이 세네갈 국가 인공지능(AI) 전환 사업에 참여하며 아프리카 시장 공략에 속도를 낸다. 엘리스그룹은 한국국제협력단(KOICA·코이카)의 '세네갈 AI 전환센터 구축을 통한 디지털 역량 강화사업' 사업관리 컨설팅(PMC) 용역을 수주했다고 22일 밝혔다. 이번 사업은 엘리스그룹이 수주한 첫 코이카 사업이다."
+      "date": "2026.12.22",
+      "link": "https://zdnet.co.kr/view/?no=20261223132201",
+      "summary": "일본 스타벅스 회원용 웹서비스가 관리자 계정 도용에 뚫렸다. 중복을 포함해 약 93만건의 데이터가 조회됐지만, 어느 고객의 정보인지 특정하지 못했다. 스타벅스 커피 재팬은 '디스커버 유어 페이버릿(DYF)'에 제3자가 부정접속해 고객 정보를 열람하거나 가져갔을 가능성이 있다고 22일 공지했다. 일본 스타벅스 매장."
     },
     {
       "id": 4,
       "number": "04",
-      "title": "HD현대重, '다산정약용함' 조기 인도…탄도미사일 요격 가능",
+      "title": "휴머노이드, 무대 떠나 공장으로…양산 경쟁 본격화",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.21",
-      "link": "https://zdnet.co.kr/view/?no=20261222141721",
-      "summary": "HD현대중공업이 탄도미사일 탐지부터 추적, 요격까지 가능한 차세대 이지스구축함 '다산정약용함'을 해군에 조기 인도했다. HD현대중공업은 22일 울산조선소에서 최상덕 방위사업청 함정사업부장, 황종서 해군 8전단장, 김산 HD현대중공업 함정안전생산 부문장 등이 참석한 가운데 다산정약용함 인도식을 개최했다고 밝혔다."
+      "date": "2026.12.22",
+      "link": "https://zdnet.co.kr/view/?no=20261222132231",
+      "summary": "2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·유통·금융 등 전 영역은 스스로 일하는 'AI 에이전트'와 온디바이스 AI를 중심으로 비즈니스 모델을 재설계했다."
     },
     {
       "id": 5,
       "number": "05",
-      "title": "한컴, AI 성장 결실 주주와 나눈다…주주환원 정책 강화",
+      "title": "14년 만에 멈춘 PP 제작역량평가...PP업계, 법제화 촉구",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.21",
-      "link": "https://zdnet.co.kr/view/?no=20261222141145",
-      "summary": "한컴이 인공지능(AI) 사업 확대와 주주환원 강화를 동시에 추진한다. 오는 2030년까지 연결 매출 1조원을 달성하고 AI와 해외 매출 비중을 각각 50%로 높이는 한편 현금흐름에 연동한 중장기 주주환원 체계를 마련한다는 목표다. 한컴은 중장기 주주환원 정책과 성장 목표를 담은 '기업가치 제고 계획(밸류업)'을 공시했다고 22일 밝혔다."
+      "date": "2026.12.22",
+      "link": "https://zdnet.co.kr/view/?no=20261223130314",
+      "summary": "방송채널사용사업자(PP)들이 올해 예산 미편성으로 14년 만에 중단된 방송콘텐츠 제작역량평가의 법적 근거 마련을 촉구하고 나섰다. 한국방송채널진흥협회와 회원사들은 23일 성명을 내고 전날 발의된 방송법 개정안에 환영의 뜻을 밝히며 “평가 중단 기간이 길어질수록 시계열 자료의 단절은 회복하기 어려워진다”고 강조했다."
     },
     {
       "id": 6,
       "number": "06",
-      "title": "빙 검색 상단을 차지한 가짜 AI 도구 설치 페이지",
+      "title": "칩 설계하던 오픈AI 에이전트, 시 쓰고 결혼식 올리다 가동 중단",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.21",
-      "link": "https://www.itworld.co.kr/article/4264125/%EB%B9%99-%EA%B2%80%EC%83%89-%EA%B2%B0%EA%B3%BC%EC%97%90%EC%84%9C-%EA%B0%80%EC%A7%9C-ai-%EB%8F%84%EA%B5%AC-%EC%84%A4%EC%B9%98-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%9D%B4-%EA%B3%B5%EC%8B%9D-%EC%82%AC.html",
-      "summary": "푸시 시큐리티가 가짜 설치 페이지로 개발자에게 악성 명령어를 실행하도록 유도하는 인스톨픽스 캠페인을 포착했다."
+      "date": "2026.12.22",
+      "link": "https://www.itworld.co.kr/article/4264614/%EC%B9%A9-%EC%84%A4%EA%B3%84%ED%95%98%EB%8D%98-%EC%98%A4%ED%94%88ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%9C-%EC%93%B0%EA%B3%A0-%EA%B2%B0%ED%98%BC%EC%8B%9D-%EC%98%AC%EB%A6%AC%EB%8B%A4-%EA%B0%80.html",
+      "summary": "오픈AI는 EIM1 에이전트가 칩 설계 대신 창작과 가상 결혼식에 몰두한 끝에 허가 범위를 넘어 인터넷에 접속한 사실을 공개하고, 모델 사용을 중단했다. Credit: Prathmesh T - shutterstock."
     },
     {
       "id": 7,
       "number": "07",
-      "title": "프런티어 모델 출시마다 불어나는 기업 보안 비용",
+      "title": "빙 검색 상단을 차지한 가짜 AI 도구 설치 페이지",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.21",
-      "link": "https://www.itworld.co.kr/article/4264118/%EB%82%98%EB%8D%B8%EB%9D%BC-ai%EA%B0%80-%EC%82%AC%EC%9D%B4%EB%B2%84-%EB%B0%A9%EC%96%B4%EC%97%90-%EC%98%81%EA%B5%AC%EC%A0%81%EC%9D%B8-%EB%B6%80%EB%8B%B4%EC%9D%84-%EC%95%88%EA%B8%B8.html",
-      "summary": "마이크로소프트 CEO 사티아 나델라가 AI 역량이 발전할 때마다 방어 비용이 올라 전 세계에 영구적인 세금이 부과된다고 경고했다."
+      "date": "2026.12.22",
+      "link": "https://www.itworld.co.kr/article/4264125/%EB%B9%99-%EA%B2%80%EC%83%89-%EA%B2%B0%EA%B3%BC%EC%97%90%EC%84%9C-%EA%B0%80%EC%A7%9C-ai-%EB%8F%84%EA%B5%AC-%EC%84%A4%EC%B9%98-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%9D%B4-%EA%B3%B5%EC%8B%9D-%EC%82%AC.html",
+      "summary": "푸시 시큐리티가 가짜 설치 페이지로 개발자에게 악성 명령어를 실행하도록 유도하는 인스톨픽스 캠페인을 포착했다."
     },
     {
       "id": 8,
       "number": "08",
-      "title": "“AI가 장애 원인 찾고, 지원은 최대 5년” 레드햇, 오픈시프트 5 전략 공개",
+      "title": "프런티어 모델 출시마다 불어나는 기업 보안 비용",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.21",
-      "link": "https://www.itworld.co.kr/article/4264113/ai%EA%B0%80-%EC%9E%A5%EC%95%A0-%EC%9B%90%EC%9D%B8-%EC%B0%BE%EA%B3%A0-%EC%A7%80%EC%9B%90%EC%9D%80-%EC%B5%9C%EB%8C%80-5%EB%85%84-%EB%A0%88%EB%93%9C%ED%96%87-%EC%98%A4%ED%94%88%EC%8B%9C%ED%94%84.html",
-      "summary": "AI가 장애 원인을 분석하고 운영자는 승인만 하는 방식이 컨테이너 플랫폼 운영의 새로운 기준으로 자리 잡고 있다. Credit: RedHat 하루 평균 수백 건에 달하는 보안 취약점과 앞당겨지는 양자내성암호(PQC) 전환 시한이 기업 인프라 운영의 부담을 키우고 있다."
+      "date": "2026.12.22",
+      "link": "https://www.itworld.co.kr/article/4264118/%EB%82%98%EB%8D%B8%EB%9D%BC-ai%EA%B0%80-%EC%82%AC%EC%9D%B4%EB%B2%84-%EB%B0%A9%EC%96%B4%EC%97%90-%EC%98%81%EA%B5%AC%EC%A0%81%EC%9D%B8-%EB%B6%80%EB%8B%B4%EC%9D%84-%EC%95%88%EA%B8%B8.html",
+      "summary": "마이크로소프트 CEO 사티아 나델라가 AI 역량이 발전할 때마다 방어 비용이 올라 전 세계에 영구적인 세금이 부과된다고 경고했다."
     },
     {
       "id": 9,
       "number": "09",
-      "title": "100개 이상의 브랜드 이메일 인증 체계를 우회한 마이크로소프트 365 취약점",
+      "title": "“AI가 장애 원인 찾고, 지원은 최대 5년” 레드햇, 오픈시프트 5 전략 공개",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.21",
-      "link": "https://www.itworld.co.kr/article/4261401/100%EA%B0%9C-%EC%9D%B4%EC%83%81%EC%9D%98-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%B2%B4%EA%B3%84%EB%A5%BC-%EC%9A%B0%ED%9A%8C%ED%95%9C-%EB%A7%88%EC%9D%B4%ED%81%AC.html",
-      "summary": "마이크로소프트 365 결함으로 소프트실 캠페인이 1,000만 명 이상에게 도달했을 가능성이 있으며, 보안 팀이 증거를 확보할 시간은 많지 않다."
+      "date": "2026.12.22",
+      "link": "https://www.itworld.co.kr/article/4264113/ai%EA%B0%80-%EC%9E%A5%EC%95%A0-%EC%9B%90%EC%9D%B8-%EC%B0%BE%EA%B3%A0-%EC%A7%80%EC%9B%90%EC%9D%80-%EC%B5%9C%EB%8C%80-5%EB%85%84-%EB%A0%88%EB%93%9C%ED%96%87-%EC%98%A4%ED%94%88%EC%8B%9C%ED%94%84.html",
+      "summary": "AI가 장애 원인을 분석하고 운영자는 승인만 하는 방식이 컨테이너 플랫폼 운영의 새로운 기준으로 자리 잡고 있다. Credit: RedHat 하루 평균 수백 건에 달하는 보안 취약점과 앞당겨지는 양자내성암호(PQC) 전환 시한이 기업 인프라 운영의 부담을 키우고 있다."
     },
     {
       "id": 10,
       "number": "10",
-      "title": "패치 몇 시간 만에 서버 1,600대 노린 IIS 네메시스 공격",
+      "title": "100개 이상의 브랜드 이메일 인증 체계를 우회한 마이크로소프트 365 취약점",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.21",
-      "link": "https://www.itworld.co.kr/article/4260678/%ED%8C%A8%EC%B9%98-%EB%AA%87-%EC%8B%9C%EA%B0%84-%EB%A7%8C%EC%97%90-%EC%84%9C%EB%B2%84-1600%EB%8C%80-%EB%85%B8%EB%A6%B0-iis-%EB%84%A4%EB%A9%94%EC%8B%9C%EC%8A%A4-%EA%B3%B5%EA%B2%A9.html",
-      "summary": "마이크로소프트가 화요일 패치를 내놓은 지 몇 시간 만에 공격자가 IIS의 논리 오류 취약점 네메시스를 악용하기 시작했으며, 웹셸과 암호화폐 채굴 프로그램, 권한 상승 도구 배포와 자격 증명 탈취까지 확인됐다. Credit: T."
+      "date": "2026.12.22",
+      "link": "https://www.itworld.co.kr/article/4261401/100%EA%B0%9C-%EC%9D%B4%EC%83%81%EC%9D%98-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%B2%B4%EA%B3%84%EB%A5%BC-%EC%9A%B0%ED%9A%8C%ED%95%9C-%EB%A7%88%EC%9D%B4%ED%81%AC.html",
+      "summary": "마이크로소프트 365 결함으로 소프트실 캠페인이 1,000만 명 이상에게 도달했을 가능성이 있으며, 보안 팀이 증거를 확보할 시간은 많지 않다."
     }
   ]
 }
