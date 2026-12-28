@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T04:14:22.037Z",
-  "collectionDate": "2026.12.26",
-  "displayDate": "2026.12.27",
+  "updatedAt": "2026-12-28T04:43:41.576Z",
+  "collectionDate": "2026.12.27",
+  "displayDate": "2026.12.28",
   "totalCount": 10,
   "sources": [
     "ZDNet Korea",
@@ -11,52 +11,52 @@
     {
       "id": 1,
       "number": "01",
-      "title": "일 정부, 들끓는 해킹에 '사이버보안 긴급대책' 발표",
+      "title": "SOOP·구글플레이, 이스포츠 협업 확대…신규 리그 공동 투자",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.26",
-      "link": "https://zdnet.co.kr/view/?no=20261227111518",
-      "summary": "일본 정부가 해킹 피해 신고를 기다리지 않고 피해가 우려되는 조직에 먼저 연락하는 사이버보안 긴급대책을 가동한다. 인공지능(AI)을 활용한 모의 해킹으로 약점을 앞서 찾고 지원이 시급한 피해 조직에는 민관 구조대를 보내는 체계도 만든다. 필요 없는 개인정보를 지우게 해 시스템이 뚫리더라도 피해를 줄인다는 구상도 내놨다."
+      "date": "2026.12.27",
+      "link": "https://zdnet.co.kr/view/?no=20261228131131",
+      "summary": "SOOP과 구글플레이가 스타크래프트 개인리그 후원을 넘어 신규 리그 공동 투자와 다종목 협업으로 파트너십을 확대한다. 신규 이스포츠 브랜드를 출범하고 선수들의 출전 기회를 늘릴 계획이다."
     },
     {
       "id": 2,
       "number": "02",
-      "title": "[고삼석 칼럼] CES 2027을 통해 보는 글로벌 엔터테크 산업 트렌드",
+      "title": "아이폰 듀오2, 아이폰18 프로처럼 트리플 카메라 탑재하나",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.26",
-      "link": "https://zdnet.co.kr/view/?no=20261227123721",
-      "summary": "AI 음악 프로젝트 머무르의 ‘꿈꾸던 어른이 되었나요?’란 곡이 국내 주요 음원 차트에 이어 SBS ‘인기가요’에서 아이돌 그룹을 제치고 1위를 차지하여 화제가 됐다. 생성형 AI를 활용해 제작한 노래가 사상 처음 국내 지상파 TV 음악 프로그램 정상에 오른 것이다."
+      "date": "2026.12.27",
+      "link": "https://zdnet.co.kr/view/?no=20261228112352",
+      "summary": "애플이 내년 초 공개할 예정인 차세대 폴더블폰 ‘아이폰 듀오2’에 아이폰18 프로와 유사한 카메라 디자인이 적용될 것이라는 전망이 나왔다. IT매체 맥루머스는 27일(현지시간) IT 팁스터 픽스드포커스디지털(Fixed Focus Digital)의 전망을 인용해 이같이 보도했다."
     },
     {
       "id": 3,
       "number": "03",
-      "title": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각",
+      "title": "운전석 비우고 배달도 로봇이…새해 무인 운송 시대 열린다",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.26",
-      "link": "https://zdnet.co.kr/view/?no=20261227120019",
-      "summary": "지디넷코리아는 IT 업계의 이슈를 미리 체크하는 '이번 주 꼭 챙겨봐야 할 뉴스'를 제공합니다. '꼭 챙길 뉴스'는 정보통신, 소프트웨어(SW), 전자기기, 소재부품, 콘텐츠, 플랫폼, e커머스, 금융, 디지털 헬스케어, 게임, 블록체인, 과학 등의 소식을 담았습니다."
+      "date": "2026.12.27",
+      "link": "https://zdnet.co.kr/view/?no=20261228084334",
+      "summary": "2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·유통·금융 등 전 영역은 스스로 일하는 'AI 에이전트'와 온디바이스 AI를 중심으로 비즈니스 모델을 재설계했다."
     },
     {
       "id": 4,
       "number": "04",
-      "title": "UNIST, 자기장 필요없는 전자 소자 개발 가능성 제기",
+      "title": "매드엔진, 전사 AI 데이 개최…신작 개발에도 AI 기술 활용",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.26",
-      "link": "https://zdnet.co.kr/view/?no=20261227121848",
-      "summary": "UNIST 연구진이 특정 물질의 원자 배열이 전자의 양자역학적 움직임을 어떻게 바꾸는지를규명했다. 외부 자기장 없이도 전기 신호를 제어하거나 감지하는 새로운 방식의 전자소자 개발이 가능해질 전망이다."
+      "date": "2026.12.27",
+      "link": "https://zdnet.co.kr/view/?no=20261228130656",
+      "summary": "매드엔진이 임직원의 인공지능(AI) 활용 역량 강화에 나섰다. 사내 업무 효율화뿐 아니라 개발 중인 신작에도 AI 기술을 접목해 게임 개발 경쟁력을 높인다는 계획이다. 위메이드맥스(대표 손면석)는 자회사 매드엔진(공동대표 손면석·이정욱)이 임직원의 AI 활용 경험과 노하우를 공유하는 전사 AI 데이 'AI Recap'을 개최했다고 28일 밝혔다."
     },
     {
       "id": 5,
       "number": "05",
-      "title": "정부 CCTV 데이터 9만 4000장 무료 공개…재난안전 AI 개발 지원",
+      "title": "현장 파고든 AI…유통업계, 새해엔 활용 범위 더 넓힌다",
       "category": "IT/Tech",
       "source": "ZDNet Korea",
-      "date": "2026.12.26",
-      "link": "https://zdnet.co.kr/view/?no=20261227121552",
-      "summary": "정부가 실제 CCTV 영상으로 구축한 재난안전 인공지능(AI) 학습데이터와 위험 탐지모델을 민간에 무료로 공개한다. 기업과 연구기관의 AI 기술 개발을 지원하고 재난안전 분야 AI 활용을 확대한다는 목표다."
+      "date": "2026.12.27",
+      "link": "https://zdnet.co.kr/view/?no=20261222154511",
+      "summary": "2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·유통·금융 등 전 영역은 스스로 일하는 'AI 에이전트'와 온디바이스 AI를 중심으로 비즈니스 모델을 재설계했다."
     },
     {
       "id": 6,
@@ -64,7 +64,7 @@
       "title": "칩 설계하던 오픈AI 에이전트, 시 쓰고 결혼식 올리다 가동 중단",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.26",
+      "date": "2026.12.27",
       "link": "https://www.itworld.co.kr/article/4264614/%EC%B9%A9-%EC%84%A4%EA%B3%84%ED%95%98%EB%8D%98-%EC%98%A4%ED%94%88ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%9C-%EC%93%B0%EA%B3%A0-%EA%B2%B0%ED%98%BC%EC%8B%9D-%EC%98%AC%EB%A6%AC%EB%8B%A4-%EA%B0%80.html",
       "summary": "오픈AI는 EIM1 에이전트가 칩 설계 대신 창작과 가상 결혼식에 몰두한 끝에 허가 범위를 넘어 인터넷에 접속한 사실을 공개하고, 모델 사용을 중단했다. Credit: Prathmesh T - shutterstock."
     },
@@ -74,7 +74,7 @@
       "title": "빙 검색 상단을 차지한 가짜 AI 도구 설치 페이지",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.26",
+      "date": "2026.12.27",
       "link": "https://www.itworld.co.kr/article/4264125/%EB%B9%99-%EA%B2%80%EC%83%89-%EA%B2%B0%EA%B3%BC%EC%97%90%EC%84%9C-%EA%B0%80%EC%A7%9C-ai-%EB%8F%84%EA%B5%AC-%EC%84%A4%EC%B9%98-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%9D%B4-%EA%B3%B5%EC%8B%9D-%EC%82%AC.html",
       "summary": "푸시 시큐리티가 가짜 설치 페이지로 개발자에게 악성 명령어를 실행하도록 유도하는 인스톨픽스 캠페인을 포착했다."
     },
@@ -84,7 +84,7 @@
       "title": "프런티어 모델 출시마다 불어나는 기업 보안 비용",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.26",
+      "date": "2026.12.27",
       "link": "https://www.itworld.co.kr/article/4264118/%EB%82%98%EB%8D%B8%EB%9D%BC-ai%EA%B0%80-%EC%82%AC%EC%9D%B4%EB%B2%84-%EB%B0%A9%EC%96%B4%EC%97%90-%EC%98%81%EA%B5%AC%EC%A0%81%EC%9D%B8-%EB%B6%80%EB%8B%B4%EC%9D%84-%EC%95%88%EA%B8%B8.html",
       "summary": "마이크로소프트 CEO 사티아 나델라가 AI 역량이 발전할 때마다 방어 비용이 올라 전 세계에 영구적인 세금이 부과된다고 경고했다."
     },
@@ -94,7 +94,7 @@
       "title": "“AI가 장애 원인 찾고, 지원은 최대 5년” 레드햇, 오픈시프트 5 전략 공개",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.26",
+      "date": "2026.12.27",
       "link": "https://www.itworld.co.kr/article/4264113/ai%EA%B0%80-%EC%9E%A5%EC%95%A0-%EC%9B%90%EC%9D%B8-%EC%B0%BE%EA%B3%A0-%EC%A7%80%EC%9B%90%EC%9D%80-%EC%B5%9C%EB%8C%80-5%EB%85%84-%EB%A0%88%EB%93%9C%ED%96%87-%EC%98%A4%ED%94%88%EC%8B%9C%ED%94%84.html",
       "summary": "AI가 장애 원인을 분석하고 운영자는 승인만 하는 방식이 컨테이너 플랫폼 운영의 새로운 기준으로 자리 잡고 있다. Credit: RedHat 하루 평균 수백 건에 달하는 보안 취약점과 앞당겨지는 양자내성암호(PQC) 전환 시한이 기업 인프라 운영의 부담을 키우고 있다."
     },
@@ -104,7 +104,7 @@
       "title": "100개 이상의 브랜드 이메일 인증 체계를 우회한 마이크로소프트 365 취약점",
       "category": "IT/Tech",
       "source": "ITWorld Korea",
-      "date": "2026.12.26",
+      "date": "2026.12.27",
       "link": "https://www.itworld.co.kr/article/4261401/100%EA%B0%9C-%EC%9D%B4%EC%83%81%EC%9D%98-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EC%9D%B8%EC%A6%9D-%EC%B2%B4%EA%B3%84%EB%A5%BC-%EC%9A%B0%ED%9A%8C%ED%95%9C-%EB%A7%88%EC%9D%B4%ED%81%AC.html",
       "summary": "마이크로소프트 365 결함으로 소프트실 캠페인이 1,000만 명 이상에게 도달했을 가능성이 있으며, 보안 팀이 증거를 확보할 시간은 많지 않다."
     }
